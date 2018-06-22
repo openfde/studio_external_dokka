@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4bc693d_fc36d93d",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1291560
+      },
+      "writtenOn": "2018-06-22T19:00:09Z",
+      "side": 1,
+      "message": "Can you parse maven/org/jetbrains/dokka/dokka-fatjar/maven-metadata.xml (in Go?) to get this version? That way we don\u0027t have to modify the version every time there\u0027s a dokka update.",
+      "range": {
+        "startLine": 18,
+        "startChar": 51,
+        "endLine": 18,
+        "endChar": 108
+      },
+      "revId": "3ac47564dcf92f034a9b2b8f8ae3160681388735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
