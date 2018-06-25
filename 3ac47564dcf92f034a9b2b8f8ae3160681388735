@@ -22,6 +22,30 @@
       "revId": "3ac47564dcf92f034a9b2b8f8ae3160681388735",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "75567b36_c674b970",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2018-06-25T17:56:12Z",
+      "side": 1,
+      "message": "We don\u0027t want to be parsing files besides Android.bp files when running Soong.",
+      "parentUuid": "e4bc693d_fc36d93d",
+      "range": {
+        "startLine": 18,
+        "startChar": 51,
+        "endLine": 18,
+        "endChar": 108
+      },
+      "revId": "3ac47564dcf92f034a9b2b8f8ae3160681388735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
