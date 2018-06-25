@@ -46,6 +46,30 @@
       "revId": "3ac47564dcf92f034a9b2b8f8ae3160681388735",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c0228db0_d00d1d1f",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1291560
+      },
+      "writtenOn": "2018-06-25T17:58:15Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "75567b36_c674b970",
+      "range": {
+        "startLine": 18,
+        "startChar": 51,
+        "endLine": 18,
+        "endChar": 108
+      },
+      "revId": "3ac47564dcf92f034a9b2b8f8ae3160681388735",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
