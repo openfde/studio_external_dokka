@@ -3,10 +3,22 @@
   <groupId>org.jetbrains.dokka</groupId>
   <artifactId>dokka-android-gradle-plugin</artifactId>
   <versioning>
+<<<<<<< HEAD   (6b4511 Snap for 5261097 from 96f147b944e8fe7507d307addff0ec49c5f3db)
     <release>0.9.17-g20181009</release>
+=======
+    <release>0.9.17-g001</release>
+>>>>>>> BRANCH (3e8d8a Add Dokka 0.9.17-g001)
     <versions>
+<<<<<<< HEAD   (6b4511 Snap for 5261097 from 96f147b944e8fe7507d307addff0ec49c5f3db)
       <version>0.9.17-g20181009</version>
+=======
+      <version>0.9.17-g001</version>
+>>>>>>> BRANCH (3e8d8a Add Dokka 0.9.17-g001)
     </versions>
+<<<<<<< HEAD   (6b4511 Snap for 5261097 from 96f147b944e8fe7507d307addff0ec49c5f3db)
     <lastUpdated>20181009224542</lastUpdated>
+=======
+    <lastUpdated>20190411172057</lastUpdated>
+>>>>>>> BRANCH (3e8d8a Add Dokka 0.9.17-g001)
   </versioning>
 </metadata>

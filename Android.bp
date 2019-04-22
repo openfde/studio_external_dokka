@@ -15,6 +15,10 @@
 java_import {
     name: "dokka",
     host_supported: true,
+<<<<<<< HEAD   (6b4511 Snap for 5261097 from 96f147b944e8fe7507d307addff0ec49c5f3db)
     jars: ["maven/org/jetbrains/dokka/dokka-fatjar/0.9.17-g20181009/dokka-fatjar-0.9.17-g20181009.jar"],
+=======
+    jars: ["maven/org/jetbrains/dokka/dokka-fatjar/0.9.17-g001/dokka-fatjar-0.9.17-g001.jar"],
+>>>>>>> BRANCH (3e8d8a Add Dokka 0.9.17-g001)
     installable: true,
 }
