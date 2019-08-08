@@ -57,7 +57,7 @@ class JavaPsiDocumentationBuilder : JavaDocumentationBuilder {
     ) {
         this.options = options
         this.refGraph = refGraph
-        this.docParser = JavadocParser(refGraph, logger, signatureProvider, externalDocumentationLinkResolver)
+        this.docParser = JavadocParser(refGraph, logger, signatureProvider, externalDocumentationLinkResolver, options.prependSamples)
     }
 
     constructor(options: DocumentationOptions, refGraph: NodeReferenceGraph, docParser: JavaDocumentationParser) {

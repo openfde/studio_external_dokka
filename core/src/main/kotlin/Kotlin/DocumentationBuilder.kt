@@ -51,6 +51,7 @@ class DocumentationOptions(val outputDir: String,
                            val generateClassIndexPage: Boolean = true,
                            val generatePackageIndexPage: Boolean = true,
                            val sourceLinks: List<SourceLinkDefinition> = emptyList(),
+                           val prependSamples: Boolean = false,
                            val impliedPlatforms: List<String> = emptyList(),
                            // Sorted by pattern length
                            perPackageOptions: List<PackageOptions> = emptyList(),

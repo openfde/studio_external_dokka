@@ -27,6 +27,9 @@ class DokkaArguments {
     @set:Argument(value = "useSamplesURL", description = "Download samples from URL into root folder")
     var useSamplesURL: Boolean = false
 
+    @set:Argument(value = "prependSamples", description = "Prepend samples/ to directories containing @sample")
+    var prependSamples: Boolean = false
+
     @set:Argument(value = "output", description = "Output directory path")
     var outputDir: String = "out/doc/"
 
@@ -133,6 +136,7 @@ object MainKt {
             arguments.outputFormat,
             skipDeprecated = arguments.nodeprecated,
             sourceLinks = sourceLinks,
+            prependSamples = arguments.prependSamples,
             impliedPlatforms = arguments.impliedPlatforms.split(','),
             perPackageOptions = parsePerPackageOptions(arguments.packageOptions),
             jdkVersion = arguments.jdkVersion,

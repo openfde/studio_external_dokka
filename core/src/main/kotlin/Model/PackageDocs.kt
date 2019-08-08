@@ -81,7 +81,7 @@ class PackageDocs
         )
 
         val psiClass = PsiTreeUtil.getChildOfType(psiFile, PsiClass::class.java)!!
-        val parser = JavadocParser(refGraph, logger, elementSignatureProvider, linkResolver?.externalDocumentationLinkResolver!!)
+        val parser = JavadocParser(refGraph, logger, elementSignatureProvider, linkResolver?.externalDocumentationLinkResolver!!, prependSamples = false)
         findOrCreatePackageContent(packageName).apply {
             val content = parser.parseDocumentation(psiClass).content
             children.addAll(content.children)

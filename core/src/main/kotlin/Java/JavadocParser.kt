@@ -49,7 +49,8 @@ class JavadocParser(
     private val refGraph: NodeReferenceGraph,
     private val logger: DokkaLogger,
     private val signatureProvider: ElementSignatureProvider,
-    private val externalDocumentationLinkResolver: ExternalDocumentationLinkResolver
+    private val externalDocumentationLinkResolver: ExternalDocumentationLinkResolver,
+    private val prependSamples: Boolean
 ) : JavaDocumentationParser {
 
     private fun ContentSection.appendTypeElement(
@@ -612,7 +613,9 @@ class JavadocParser(
         val potentialDelimiter = pathContent.substringAfterLast(" ").trim()
 
         val delimiter = if (potentialDelimiter == formattedPath) "" else potentialDelimiter
-        val path = "samples/$formattedPath"
+        var prepend = ""
+        if(prependSamples) prepend = "samples/"
+        val path = "$prepend$formattedPath"
 
         return Pair(path, delimiter)
     }
