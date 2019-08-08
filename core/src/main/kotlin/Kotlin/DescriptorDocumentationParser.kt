@@ -175,7 +175,8 @@ class DescriptorDocumentationParser @Inject constructor(
                     refGraph,
                     logger,
                     signatureProvider,
-                    externalDocumentationLinkResolver
+                    externalDocumentationLinkResolver,
+                    options.prependSamples
             ).parseDocumentation(psi as PsiNamedElement)
             return parseResult.content to { node ->
                 parseResult.deprecatedContent?.let {
