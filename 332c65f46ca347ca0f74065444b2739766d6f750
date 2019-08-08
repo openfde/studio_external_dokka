@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d98b5d33_72ab6946",
+        "filename": "core/src/main/kotlin/Java/JavadocParser.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1370655
+      },
+      "writtenOn": "2019-08-08T05:13:11Z",
+      "side": 1,
+      "message": "what about something like:\n\nval path \u003d if (prependSamples) {\n  \"samples/$formattedPath\"\n} else {\n  \"$formattedPath\"\n}",
+      "revId": "332c65f46ca347ca0f74065444b2739766d6f750",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
