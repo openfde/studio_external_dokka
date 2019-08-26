@@ -22,6 +22,30 @@
       "revId": "a7aa01394ddc3ee93ed7a912222f73924fd583ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "267c8377_7f4e2b90",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1370655
+      },
+      "writtenOn": "2019-08-26T18:45:27Z",
+      "side": 1,
+      "message": "The latter is correct.  Updated the CL description with suggested change.",
+      "parentUuid": "302d7e79_decc2cb2",
+      "range": {
+        "startLine": 10,
+        "startChar": 54,
+        "endLine": 11,
+        "endChar": 31
+      },
+      "revId": "a7aa01394ddc3ee93ed7a912222f73924fd583ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
