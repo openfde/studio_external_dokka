@@ -467,10 +467,9 @@ class JavadocParser(
             }
         }
 
-        // Loads script from CDN, ScriptBlock objects constructs HTML object
+        // Loads MathJax script from local source, which then updates MathJax HTML code
         "usesMathJax" -> {
-            "<script type=\"text/javascript\" async src=\"https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/" +
-                    "latest.js?config=TeX-AMS_SVG\"></script>"
+            "<script src=\"/_static/js/managed/mathjax/MathJax.js?config=TeX-AMS_SVG\"></script>"
         }
 
         else -> tag.text
