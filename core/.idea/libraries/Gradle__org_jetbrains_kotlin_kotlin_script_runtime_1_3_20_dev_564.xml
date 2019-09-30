@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="Gradle: org.jetbrains.kotlin:kotlin-script-runtime:1.3.20-dev-564">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-script-runtime/1.3.20-dev-564/b1d6ba3f49e1c7490d882d4de4c0aa1e0c9928db/kotlin-script-runtime-1.3.20-dev-564.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-script-runtime/1.3.20-dev-564/d0159b3e889c3a18efc80394c203a1719d7dcc31/kotlin-script-runtime-1.3.20-dev-564-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

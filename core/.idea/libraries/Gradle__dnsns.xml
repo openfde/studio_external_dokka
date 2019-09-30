@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Gradle: dnsns">
+    <CLASSES>
+      <root url="jar://$APPLICATION_HOME_DIR$/jre/jre/lib/ext/dnsns.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

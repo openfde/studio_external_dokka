@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Gradle: kotlinx-html-jvm-0.6.8-google">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/kotlinx-html-jvm-0.6.8-google.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

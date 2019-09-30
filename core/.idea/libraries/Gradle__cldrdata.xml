@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Gradle: cldrdata">
+    <CLASSES>
+      <root url="jar://$APPLICATION_HOME_DIR$/jre/jre/lib/ext/cldrdata.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

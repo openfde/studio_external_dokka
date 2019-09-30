@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/.." />
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/../integration" />
+            <option value="$PROJECT_DIR$/../runners" />
+            <option value="$PROJECT_DIR$/../runners/android-gradle-plugin" />
+            <option value="$PROJECT_DIR$/../runners/ant" />
+            <option value="$PROJECT_DIR$/../runners/cli" />
+            <option value="$PROJECT_DIR$/../runners/fatjar" />
+            <option value="$PROJECT_DIR$/../runners/gradle-integration-tests" />
+            <option value="$PROJECT_DIR$/../runners/gradle-plugin" />
+            <option value="$PROJECT_DIR$/../runners/maven-plugin" />
+          </set>
+        </option>
+        <option name="resolveModulePerSourceSet" value="false" />
+        <option name="testRunner" value="PLATFORM" />
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

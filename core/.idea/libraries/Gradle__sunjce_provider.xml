@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Gradle: sunjce_provider">
+    <CLASSES>
+      <root url="jar://$APPLICATION_HOME_DIR$/jre/jre/lib/ext/sunjce_provider.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

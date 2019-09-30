@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-724467928/android-gradle-plugin.iml" filepath="$PROJECT_DIR$/.idea/modules/-724467928/android-gradle-plugin.iml" group="dokka/runners/android-gradle-plugin" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1776200116/ant.iml" filepath="$PROJECT_DIR$/.idea/modules/1776200116/ant.iml" group="dokka/runners/ant" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1776201965/cli.iml" filepath="$PROJECT_DIR$/.idea/modules/1776201965/cli.iml" group="dokka/runners/cli" />
+      <module fileurl="file://$PROJECT_DIR$/core.iml" filepath="$PROJECT_DIR$/core.iml" group="dokka/core" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-873216984/dokka.iml" filepath="$PROJECT_DIR$/.idea/modules/-873216984/dokka.iml" group="dokka" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/911814005/fatjar.iml" filepath="$PROJECT_DIR$/.idea/modules/911814005/fatjar.iml" group="dokka/runners/fatjar" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1796676811/gradle-integration-tests.iml" filepath="$PROJECT_DIR$/.idea/modules/-1796676811/gradle-integration-tests.iml" group="dokka/runners/gradle-integration-tests" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-2026757370/gradle-plugin.iml" filepath="$PROJECT_DIR$/.idea/modules/-2026757370/gradle-plugin.iml" group="dokka/runners/gradle-plugin" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1150248339/integration.iml" filepath="$PROJECT_DIR$/.idea/modules/-1150248339/integration.iml" group="dokka/integration" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-134382456/maven-plugin.iml" filepath="$PROJECT_DIR$/.idea/modules/-134382456/maven-plugin.iml" group="dokka/runners/maven-plugin" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/661086300/runners.iml" filepath="$PROJECT_DIR$/.idea/modules/661086300/runners.iml" group="dokka/runners" />
+    </modules>
+  </component>
+</project>
