@@ -16,6 +16,24 @@
       "revId": "9c5d00fa1ade4f590bbfc81efd6d437618e44ae6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c6a08350_d20d3213",
+        "filename": "core/src/main/kotlin/Formats/DacHtmlFormat.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-10-02T13:54:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5f850e61_0382ad43",
+      "revId": "9c5d00fa1ade4f590bbfc81efd6d437618e44ae6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
