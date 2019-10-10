@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fb6002c0_d63a1e1e",
+        "filename": "core/src/main/kotlin/Kotlin/DescriptorDocumentationParser.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-10-10T19:40:22Z",
+      "side": 1,
+      "message": "This code should probably move into an open method so that it can be overridden if necessary",
+      "revId": "469906af41c3e66894cdc67c67c8b9d0ea3f7862",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d1688287_7504bce9",
+        "filename": "core/src/main/kotlin/Kotlin/DescriptorDocumentationParser.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-10-10T19:40:22Z",
+      "side": 1,
+      "message": "can we avoid the !! here?",
+      "revId": "469906af41c3e66894cdc67c67c8b9d0ea3f7862",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
