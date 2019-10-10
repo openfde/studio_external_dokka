@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dd31d9a5_834a491e",
+        "filename": "core/src/main/kotlin/Samples/DevsiteSampleProcessingService.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-10-10T19:50:55Z",
+      "side": 1,
+      "message": "Should we call this DAC like other overrides?",
+      "revId": "644298df5416b8de5c2eb5d0c0b161f3a82cb83e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86026a96_b5c2c150",
+        "filename": "core/src/main/kotlin/Samples/DevsiteSampleProcessingService.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-10-10T19:50:55Z",
+      "side": 1,
+      "message": "I wonder how we could make this more generic so it could be committed in the future. Maybe we need to create something like @HideSampleImport annotations in the sample so it is explicit what is included?",
+      "revId": "644298df5416b8de5c2eb5d0c0b161f3a82cb83e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
