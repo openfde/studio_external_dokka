@@ -20,7 +20,9 @@ import org.jetbrains.kotlin.kdoc.psi.impl.KDocTag
 import org.jetbrains.kotlin.load.java.descriptors.JavaCallableMemberDescriptor
 import org.jetbrains.kotlin.load.java.descriptors.JavaClassDescriptor
 import org.jetbrains.kotlin.name.FqName
+import org.jetbrains.kotlin.psi.KtBinaryExpressionWithTypeRHS
 import org.jetbrains.kotlin.psi.KtDeclaration
+import org.jetbrains.kotlin.psi.KtNamedFunction
 import org.jetbrains.kotlin.resolve.DescriptorUtils
 import org.jetbrains.kotlin.resolve.annotations.argumentValue
 import org.jetbrains.kotlin.resolve.constants.StringValue
@@ -87,6 +89,35 @@ class DescriptorDocumentationParser @Inject constructor(
                         content.append(sampleService.resolveSample(contextDescriptor, it.getSubjectName(), it))
                     KDocKnownTag.SEE ->
                         content.addTagToSeeAlso(contextDescriptor, it)
+                    KDocKnownTag.PARAM -> {
+                        val section = content.addSection(javadocSectionDisplayName(it.name), it.getSubjectName())
+                        val function = descriptor.sourcePsi() as? KtNamedFunction
+                        if (function != null) {
+                            val matchingParameter = function.valueParameters.find { parameter ->
+                                parameter.name == it.getSubjectName()
+                            }
+                            // If the @Param tag links to a type parameter, there won't be a matching parameter in the
+                            // function signature.
+                            if (matchingParameter != null) {
+                                val defaultValue = matchingParameter.defaultValue?.run {
+                                    // We have a casting expression, such as `"Hello World" as String` - we only want
+                                    // to show the default and not the cast.
+                                    // TODO: Probably can remove after b/137311217 is fixed, not sure there are any
+                                    // other times we run into this.
+                                    if (this is KtBinaryExpressionWithTypeRHS) {
+                                        left.text
+                                    } else text
+                                }
+                                section.append(ParameterInfoNode(
+                                    type = matchingParameter.typeReference!!.text,
+                                    defaultValue = defaultValue)
+                                )
+                            }
+                        }
+                        val sectionContent = it.getContent()
+                        val markdownNode = parseMarkdown(sectionContent)
+                        buildInlineContentTo(markdownNode, section, LinkResolver(linkMap, { href -> linkResolver.resolveContentLink(contextDescriptor, href) }))
+                    }
                     else -> {
                         val section = content.addSection(javadocSectionDisplayName(it.name), it.getSubjectName())
                         val sectionContent = it.getContent()
@@ -273,4 +304,13 @@ class DescriptorDocumentationParser @Inject constructor(
         return attribute
     }
 
+}
+
+/**
+ * Node holding parameter metadata that we can lookup later when building parameter tables
+ * @property type the type of the parameter
+ * @property defaultValue the default value expression, if there is one
+ */
+class ParameterInfoNode(var type: String, var defaultValue: String? = null) : ContentNode {
+    override val textLength = 0
 }
