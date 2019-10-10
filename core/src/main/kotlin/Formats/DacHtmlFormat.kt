@@ -4,8 +4,8 @@ import com.google.inject.Inject
 import com.google.inject.name.Named
 import kotlinx.html.*
 import org.jetbrains.dokka.*
+import org.jetbrains.dokka.Kotlin.ParameterInfoNode
 import org.jetbrains.dokka.Utilities.firstSentence
-import org.w3c.dom.html.HTMLElement
 import java.lang.Math.max
 import java.net.URI
 import java.util.Collections.emptyMap
@@ -118,15 +118,21 @@ class DevsiteLayoutHtmlFormatOutputBuilder(
                                         +name
                                     }
                                 }
-                                sections.forEach {
+                                sections.forEach { section ->
                                     tr {
                                         td {
-                                            code {
-                                                it.subjectName?.let { +it }
+                                            section.subjectName?.let { name ->
+                                                +name
+                                                val parameterInfo = section.children.find { it is ParameterInfoNode } as? ParameterInfoNode
+                                                parameterInfo?.run {
+                                                    code {
+                                                        +(": $type = $defaultValue")
+                                                    }
+                                                }
                                             }
                                         }
                                         td {
-                                            metaMarkup(it.children)
+                                            metaMarkup(section.children)
                                         }
                                     }
                                 }
