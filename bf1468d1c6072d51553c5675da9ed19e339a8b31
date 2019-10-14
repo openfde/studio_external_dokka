@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0f8186bd_80da66ac",
+        "filename": "core/src/main/kotlin/Formats/DacHtmlFormat.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1370655
+      },
+      "writtenOn": "2019-10-14T21:06:38Z",
+      "side": 1,
+      "message": "nit: whitespace",
+      "revId": "bf1468d1c6072d51553c5675da9ed19e339a8b31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
