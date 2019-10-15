@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "64632b7d_a9f5f843",
+        "filename": "core/src/main/kotlin/Languages/CommonLanguageService.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1343300
+      },
+      "writtenOn": "2019-10-15T11:07:57Z",
+      "side": 1,
+      "message": "I guess we actually want a hard line break after the parens as well, currently it looks like:\n\nfun Test(foo: Foo,\n    bar: Bar\n)\n\nWhen it should be:\n\nfun Test(\n    foo: Foo,\n    bar: Bar\n)",
+      "range": {
+        "startLine": 62,
+        "startChar": 8,
+        "endLine": 62,
+        "endChar": 33
+      },
+      "revId": "9f15e144a55551a45d1147689d450897ef619920",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
