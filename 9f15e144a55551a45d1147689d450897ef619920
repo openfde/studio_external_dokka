@@ -22,6 +22,30 @@
       "revId": "9f15e144a55551a45d1147689d450897ef619920",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f93bc75_57287f13",
+        "filename": "core/src/main/kotlin/Languages/CommonLanguageService.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-10-15T13:43:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "64632b7d_a9f5f843",
+      "range": {
+        "startLine": 62,
+        "startChar": 8,
+        "endLine": 62,
+        "endChar": 33
+      },
+      "revId": "9f15e144a55551a45d1147689d450897ef619920",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
