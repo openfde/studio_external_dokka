@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e13edf26_fecd33b5",
+        "filename": "core/src/main/kotlin/Kotlin/KotlinLanguageService.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1343300
+      },
+      "writtenOn": "2019-10-18T22:10:12Z",
+      "side": 1,
+      "message": "I\u0027m not sure what \u0027softLineBreak\u0027 is but we don\u0027t want to add a new line if there is just one parameter, for example we are currently generating documentation looking like:\n\nequals\nfun equals(other: Any?\n): Boolean\n\nWhen this should be on one line if there is only one parameter",
+      "revId": "ca36a1760d282fc45b63b02f51c5187eadd6ce69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
