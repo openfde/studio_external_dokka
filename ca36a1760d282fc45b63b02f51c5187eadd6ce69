@@ -16,6 +16,24 @@
       "revId": "ca36a1760d282fc45b63b02f51c5187eadd6ce69",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5c58b976_ca46ba4e",
+        "filename": "core/src/main/kotlin/Kotlin/KotlinLanguageService.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-10-21T14:06:54Z",
+      "side": 1,
+      "message": "Yep you\u0027re totally right! just fixed.",
+      "parentUuid": "e13edf26_fecd33b5",
+      "revId": "ca36a1760d282fc45b63b02f51c5187eadd6ce69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
