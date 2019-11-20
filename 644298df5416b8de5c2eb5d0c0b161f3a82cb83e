@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "38c854f1_b4db7749",
+        "filename": "core/src/main/kotlin/Samples/DevsiteSampleProcessingService.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1343300
+      },
+      "writtenOn": "2019-11-20T12:26:39Z",
+      "side": 1,
+      "message": "Hm, looks like we have a mix - I named it Devsite because the other overriden things in DacHtmlFormat are named Devsite:\n\nDevsiteHtmlTemplateService\nDevsiteLayoutHtmlFormatOutputBuilderFactoryImpl\n\nDon\u0027t have a strong opinion here :)",
+      "parentUuid": "dd31d9a5_834a491e",
+      "revId": "644298df5416b8de5c2eb5d0c0b161f3a82cb83e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "86026a96_b5c2c150",
         "filename": "core/src/main/kotlin/Samples/DevsiteSampleProcessingService.kt",
         "patchSetId": 1
@@ -33,6 +51,24 @@
       "revId": "644298df5416b8de5c2eb5d0c0b161f3a82cb83e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "70b40ef6_57eb14ea",
+        "filename": "core/src/main/kotlin/Samples/DevsiteSampleProcessingService.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1343300
+      },
+      "writtenOn": "2019-11-20T12:26:39Z",
+      "side": 1,
+      "message": "Discussed offline, I think for now we\u0027re happy with just blanket-hiding non androidx imports, as our samples demonstrate androidx libraries. In the future as we add more samples, we may want to reconsider but for now this is probably fine.",
+      "parentUuid": "86026a96_b5c2c150",
+      "revId": "644298df5416b8de5c2eb5d0c0b161f3a82cb83e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
