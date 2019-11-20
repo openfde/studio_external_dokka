@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "1c9d386d_863e4289",
+        "filename": "core/src/main/kotlin/Samples/DevsiteSampleProcessingService.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1343300
+      },
+      "writtenOn": "2019-11-20T23:15:53Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "38c854f1_b4db7749",
+      "revId": "644298df5416b8de5c2eb5d0c0b161f3a82cb83e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "86026a96_b5c2c150",
         "filename": "core/src/main/kotlin/Samples/DevsiteSampleProcessingService.kt",
         "patchSetId": 1
