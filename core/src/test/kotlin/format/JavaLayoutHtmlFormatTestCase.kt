@@ -38,6 +38,12 @@ abstract class JavaLayoutHtmlFormatTestCase {
 
     val injector: Injector by lazy {
         Guice.createInjector(Module { binder ->
+
+            binder.bind<Boolean>().annotatedWith(Names.named("generateClassIndex")).toInstance(false)
+            binder.bind<Boolean>().annotatedWith(Names.named("generatePackageIndex")).toInstance(false)
+
+            binder.bind<String>().annotatedWith(Names.named("dacRoot")).toInstance("")
+            binder.bind<String>().annotatedWith(Names.named("outlineRoot")).toInstance("")
             binder.bind<File>().annotatedWith(Names.named("outputDir")).toInstance(folder.apply { create() }.root)
 
             binder.bind<DocumentationOptions>().toProvider { options }
