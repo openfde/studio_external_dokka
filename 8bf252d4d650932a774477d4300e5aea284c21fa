@@ -1,0 +1,8 @@
+Autosubmit+1: Aurimas Liutikas <aurimas@google.com>
+Presubmit-Ready+1: Aurimas Liutikas <aurimas@google.com>
+Code-Review+2: Andrea Falcone <asfalcone@google.com>
+Submitted-by: Aurimas Liutikas <aurimas@google.com>
+Submitted-at: Fri, 22 Nov 2019 19:12:43 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/external/dokka/+/1172466
+Project: platform/external/dokka
+Branch: refs/heads/master
