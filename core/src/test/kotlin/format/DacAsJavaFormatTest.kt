@@ -3,11 +3,10 @@ package org.jetbrains.dokka.tests.format
 import org.jetbrains.dokka.*
 import org.jetbrains.dokka.tests.FileGeneratorTestCase
 import org.jetbrains.dokka.tests.verifyJavaOutput
-import org.jetbrains.dokka.tests.verifyOutput
 import org.junit.Test
 
 class DacAsJavaFormatTest: FileGeneratorTestCase() {
-    override val formatService = HtmlFormatService(fileGenerator, KotlinLanguageService(), HtmlTemplateService.default(), listOf())
+    override val formatService = HtmlFormatService(fileGenerator, NewJavaLanguageService(), HtmlTemplateService.default(), listOf())
 
     @Test fun javaSeeTag() {
         verifyJavaHtmlNode("javaSeeTag")
