@@ -1,0 +1,8 @@
+Autosubmit+1: Andrea Falcone <asfalcone@google.com>
+Code-Review+2: Aurimas Liutikas <aurimas@google.com>
+Presubmit-Verified-1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Andrea Falcone <asfalcone@google.com>
+Submitted-at: Mon, 25 Nov 2019 21:48:28 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/external/dokka/+/1173870
+Project: platform/external/dokka
+Branch: refs/heads/master
