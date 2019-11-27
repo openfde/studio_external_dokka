@@ -1,5 +1,6 @@
 import org.jetbrains.DependenciesVersionGetter
 
+// Test CI
 allprojects {
     group 'org.jetbrains.dokka'
     version dokka_version
@@ -66,6 +67,7 @@ def bintrayPublication(project, List<String> _publications) {
 }
 
 task wrapper(type: Wrapper) {
+    this is invalid
     gradleVersion = '4.2.1'
     distributionUrl = "https://services.gradle.org/distributions/gradle-$gradleVersion-all.zip"
 }
