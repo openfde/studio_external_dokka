@@ -1,5 +1,6 @@
 import org.jetbrains.DependenciesVersionGetter
 
+// Test CI
 allprojects {
     group 'org.jetbrains.dokka'
     version dokka_version
