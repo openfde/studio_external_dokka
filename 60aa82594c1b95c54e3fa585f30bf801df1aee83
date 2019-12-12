@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "af7c2d19_45c45b8d",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-12-12T21:27:42Z",
+      "side": 1,
+      "message": "Remove non-null assertion. There is no containing class on the default constructor created by JavaPsiDocumentationBuilder. This does not impact any tests.",
+      "revId": "60aa82594c1b95c54e3fa585f30bf801df1aee83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6de9db25_80b9e0a9",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-12-12T21:27:42Z",
+      "side": 1,
+      "message": "check for existence of virtual file before using it. if no file exists, then there isn\u0027t anything to check against the suppressedFiles",
+      "revId": "60aa82594c1b95c54e3fa585f30bf801df1aee83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "44f5d512_558d1c49",
+        "filename": "core/src/test/kotlin/model/KotlinAsJavaTest.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-12-12T21:27:42Z",
+      "side": 1,
+      "message": "This test is now wrong because there are two functions, including the constructor",
+      "revId": "60aa82594c1b95c54e3fa585f30bf801df1aee83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
