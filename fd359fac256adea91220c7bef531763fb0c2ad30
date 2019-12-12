@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bb197c3a_0de1b3a4",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2019-12-12T21:48:11Z",
+      "side": 1,
+      "message": "Is this going to parse kotlin source as well? If so, then missing a constructor does not always imply a public one. We just hit a case like this in metalava, namely top level file kotlin classes. If you have a file Foo.kt, with only top level functions, it does not mean that FooKt has a public constructor.",
+      "range": {
+        "startLine": 213,
+        "startChar": 12,
+        "endLine": 213,
+        "endChar": 93
+      },
+      "revId": "fd359fac256adea91220c7bef531763fb0c2ad30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
