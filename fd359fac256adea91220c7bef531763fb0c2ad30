@@ -22,6 +22,30 @@
       "revId": "fd359fac256adea91220c7bef531763fb0c2ad30",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7c840a2c_5993e45d",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-12-13T19:30:38Z",
+      "side": 1,
+      "message": "This only impacts Java as Java documentation. The Kotlin documentation for the same code already displays default constructors and is not impacted by this change.",
+      "parentUuid": "bb197c3a_0de1b3a4",
+      "range": {
+        "startLine": 213,
+        "startChar": 12,
+        "endLine": 213,
+        "endChar": 93
+      },
+      "revId": "fd359fac256adea91220c7bef531763fb0c2ad30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
