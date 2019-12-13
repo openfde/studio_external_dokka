@@ -46,6 +46,30 @@
       "revId": "fd359fac256adea91220c7bef531763fb0c2ad30",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4943003e_cf8afab4",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2019-12-13T19:32:29Z",
+      "side": 1,
+      "message": "Ack. This looks like a change we should upstream. Please create a pull request for this in github.",
+      "parentUuid": "7c840a2c_5993e45d",
+      "range": {
+        "startLine": 213,
+        "startChar": 12,
+        "endLine": 213,
+        "endChar": 93
+      },
+      "revId": "fd359fac256adea91220c7bef531763fb0c2ad30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
