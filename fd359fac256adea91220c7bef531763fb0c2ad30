@@ -70,6 +70,30 @@
       "revId": "fd359fac256adea91220c7bef531763fb0c2ad30",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27333530_b072b49b",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2019-12-16T16:07:24Z",
+      "side": 1,
+      "message": "I misspoke earlier in that it does impact KotlinAsJava (I modified a test there) but does not impact parsing of Kotlin source\n\nUpstream PR:\nhttps://github.com/Kotlin/dokka/pull/542",
+      "parentUuid": "4943003e_cf8afab4",
+      "range": {
+        "startLine": 213,
+        "startChar": 12,
+        "endLine": 213,
+        "endChar": 93
+      },
+      "revId": "fd359fac256adea91220c7bef531763fb0c2ad30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
