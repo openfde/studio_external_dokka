@@ -13,8 +13,9 @@ class KotlinAsJavaTest {
             val facadeClass = pkg.members.single { it.name == "FunctionKt" }
             assertEquals(NodeKind.Class, facadeClass.kind)
 
-            val fn = facadeClass.members.single { it.kind == NodeKind.Function}
+            val fn = facadeClass.members.single()
             assertEquals("fn", fn.name)
+            assertEquals(NodeKind.Function, fn.kind)
         }
     }
 
