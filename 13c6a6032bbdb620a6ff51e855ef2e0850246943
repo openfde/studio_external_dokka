@@ -1,0 +1,8 @@
+Code-Review+2: Tiem Song <tiem@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Submitted-by: Vladimir Kryachko <vkryachko@google.com>
+Submitted-at: Wed, 08 Jan 2020 04:09:46 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/external/dokka/+/1201965
+Project: platform/external/dokka
+Branch: refs/heads/master
