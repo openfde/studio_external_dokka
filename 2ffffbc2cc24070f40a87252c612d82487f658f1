@@ -1,0 +1,9 @@
+Autosubmit+1: Tiem Song <tiem@google.com>
+Code-Review+2: Aurimas Liutikas <aurimas@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 28 Jan 2020 01:20:36 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/external/dokka/+/1219163
+Project: platform/external/dokka
+Branch: refs/heads/master
