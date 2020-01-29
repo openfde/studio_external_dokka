@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "bf7d30fe_929ff984",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-01-29T22:56:27Z",
+      "side": 1,
+      "message": "I updated the bug to note that I found this bug when fixing that one. I expanded the scope of the bug to encompass both cases.",
+      "parentUuid": "3a63aab7_7e7fb7d6",
+      "revId": "e720ab11e424f5baed6e5c5f1496623c06296fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d6e74f4_b6a8a577",
         "filename": "core/testdata/format/dac-as-java/javaConstructor.html",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2020-01-29T22:42:59Z",
       "side": 1,
       "message": "That (having the opportunity to see the change to the test) is cool",
+      "revId": "e720ab11e424f5baed6e5c5f1496623c06296fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "17a4a67f_668eba9c",
+        "filename": "core/testdata/format/dac-as-java/javaConstructor.html",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-01-29T22:56:27Z",
+      "side": 1,
+      "message": "asfalcone@ and I peer programmed for a few hours to get these tests set up 😊",
+      "parentUuid": "4d6e74f4_b6a8a577",
       "revId": "e720ab11e424f5baed6e5c5f1496623c06296fc7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
