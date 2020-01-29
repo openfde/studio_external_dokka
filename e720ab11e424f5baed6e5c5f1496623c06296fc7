@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a63aab7_7e7fb7d6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-01-29T22:42:59Z",
+      "side": 1,
+      "message": "I think this bug is saying that the \"public\" keyword is appearing method signatures but that we don\u0027t want it to. Is there a test that confirms that the \"public\" keyword doesn\u0027t appear in method signatures?",
+      "revId": "e720ab11e424f5baed6e5c5f1496623c06296fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4d6e74f4_b6a8a577",
+        "filename": "core/testdata/format/dac-as-java/javaConstructor.html",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-01-29T22:42:59Z",
+      "side": 1,
+      "message": "That (having the opportunity to see the change to the test) is cool",
+      "revId": "e720ab11e424f5baed6e5c5f1496623c06296fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
