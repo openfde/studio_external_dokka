@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "c49695c2_157e2de7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-01-29T23:38:04Z",
+      "side": 1,
+      "message": "Oh ok - that new comment in the bug address my confusion\n\nthanks",
+      "parentUuid": "8b3bd88b_94a1a26a",
+      "revId": "e720ab11e424f5baed6e5c5f1496623c06296fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d6e74f4_b6a8a577",
         "filename": "core/testdata/format/dac-as-java/javaConstructor.html",
         "patchSetId": 1

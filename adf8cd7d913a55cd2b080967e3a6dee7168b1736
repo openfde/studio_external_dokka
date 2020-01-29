@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "55b55e59_26293c39",
+        "filename": "core/src/test/kotlin/format/DacAsJavaFormatTest.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-01-29T23:38:04Z",
+      "side": 1,
+      "message": "Doesn\u0027t have to be part of this change but perhaps eventually we\u0027ll want to automatically detect all the tests and run all of them",
+      "revId": "adf8cd7d913a55cd2b080967e3a6dee7168b1736",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
