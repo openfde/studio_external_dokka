@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "8b3bd88b_94a1a26a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-01-29T23:01:51Z",
+      "side": 1,
+      "message": "As for the test. Yes, you can see existing html testcase files updated in this change. These are all used by DacAsJavaFormatTest.",
+      "parentUuid": "bf7d30fe_929ff984",
+      "revId": "e720ab11e424f5baed6e5c5f1496623c06296fc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d6e74f4_b6a8a577",
         "filename": "core/testdata/format/dac-as-java/javaConstructor.html",
         "patchSetId": 1
