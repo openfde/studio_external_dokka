@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "acc4f62c_e144ca99",
+        "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-01-31T15:37:38Z",
+      "side": 1,
+      "message": "Is the significance of this source path that it\u0027s the source for which we plan to generate and check the docs (whereas the others are just for resolving classpath references)?\n\nMaybe rename to sourcePathToVerify?",
+      "range": {
+        "startLine": 71,
+        "startChar": 8,
+        "endLine": 71,
+        "endChar": 29
+      },
+      "revId": "f9a46a506f1b1f1feac92ee49451573472930eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "59ebf0de_32debd2a",
+        "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-01-31T15:37:38Z",
+      "side": 1,
+      "message": "Can we compute primarySourceClassName based on primarySourceFilePath ?",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 72,
+        "endChar": 39
+      },
+      "revId": "f9a46a506f1b1f1feac92ee49451573472930eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d164f500_4a6d291e",
+        "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-01-31T15:37:38Z",
+      "side": 1,
+      "message": "If we remove this filter here, then you were saying that buildPagesAndReadInto will generate one .html file containing several \"\u003chtml\u003e...\u003c/html\u003e\" sections, right?\n\nThat feels more robust+clear to me but I\u0027m not exactly sure why so hopefully someone else will chime in with some opinions?",
+      "range": {
+        "startLine": 88,
+        "startChar": 46,
+        "endLine": 88,
+        "endChar": 92
+      },
+      "revId": "f9a46a506f1b1f1feac92ee49451573472930eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
