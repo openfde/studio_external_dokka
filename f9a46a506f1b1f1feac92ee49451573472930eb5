@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "bb996e81_034113f1",
+        "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-01-31T18:10:06Z",
+      "side": 1,
+      "message": "Is this re line 88?\n\nI\u0027m imagining doing one of:\n\na) explicitly calling out via a comment that we intentionally want to only verify one file\nb) modifying verifyJavaHtmlNode to call verifyOutput in a loop and verify each class one at a time against the matching .html file\nc) passing in a bunch of html files that we want to verify and then concatenating them here in verifyJavaHtmlNode and passing that into verifyOutput below\n\nI don\u0027t really have that much opinion about whether it would be better behavior to only verify one class but it seems easy to me to verify all of them and so if do only verify one I think it would make sense to call that out as intentional behavior",
+      "parentUuid": "dcc85207_ad41341e",
+      "range": {
+        "startLine": 71,
+        "startChar": 8,
+        "endLine": 71,
+        "endChar": 29
+      },
+      "revId": "f9a46a506f1b1f1feac92ee49451573472930eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "59ebf0de_32debd2a",
         "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
         "patchSetId": 2
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "We could, but then it assumes that the file name matches class inside it. Is that fine?",
       "parentUuid": "59ebf0de_32debd2a",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 72,
+        "endChar": 39
+      },
+      "revId": "f9a46a506f1b1f1feac92ee49451573472930eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "567a5b5c_0cf82221",
+        "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-01-31T18:10:06Z",
+      "side": 1,
+      "message": "Hmm, I thought that for .java files it was required by the compiler that they have to match\n\nAlthough if we also want to support kotlin files then maybe we could do \"primarySourceClassName: String \u003d null,\" and then within the method body replace null with an autocomputed value?",
+      "parentUuid": "20c9b8c7_9f4294d4",
       "range": {
         "startLine": 72,
         "startChar": 8,
