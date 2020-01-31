@@ -4,11 +4,16 @@ import com.google.inject.Guice
 import com.google.inject.Injector
 import com.google.inject.Module
 import com.google.inject.name.Names
-import org.jetbrains.dokka.*
+import org.jetbrains.dokka.DocumentationNode
+import org.jetbrains.dokka.DocumentationOptions
+import org.jetbrains.dokka.DokkaLogger
 import org.jetbrains.dokka.Formats.JavaLayoutHtmlFormatDescriptorBase
 import org.jetbrains.dokka.Formats.JavaLayoutHtmlFormatGenerator
+import org.jetbrains.dokka.Generator
 import org.jetbrains.dokka.Utilities.bind
-import org.jetbrains.dokka.tests.verifyJavaOutput
+import org.jetbrains.dokka.tests.verifyOutput
+import org.jetbrains.kotlin.cli.common.config.ContentRoot
+import org.jetbrains.kotlin.cli.jvm.config.JavaSourceRoot
 import org.junit.Rule
 import org.junit.rules.TemporaryFolder
 import java.io.File
@@ -62,17 +67,27 @@ abstract class DacFormatTestCase {
         })
     }
 
-    protected fun verifyJavaHtmlNode(fileName: String, withKotlinRuntime: Boolean = false) {
-        verifyJavaHtmlNodes(fileName, withKotlinRuntime) { model -> model.members.single().members }
-    }
-
-    private fun verifyJavaHtmlNodes(fileName: String,
-                                    withKotlinRuntime: Boolean = false,
-                                    format: String = dokkaFormat,
-                                    nodeFilter: (DocumentationModule) -> List<DocumentationNode>
+    protected fun verifyJavaHtmlNode(
+        primarySourceFilePath: String,
+        primarySourceClassName: String,
+        additionalSourceFiles: List<String> = emptyList()
     ) {
-        verifyJavaOutput("testdata/format/$dokkaFormat/$fileName.java",".html", format = format, withKotlinRuntime = withKotlinRuntime) { model, output ->
-            buildPagesAndReadInto(model, nodeFilter(model), output)
+        val primarySource: List<ContentRoot> = listOf(
+            JavaSourceRoot(File("testdata/format/$dokkaFormat/$primarySourceFilePath"), null)
+        )
+        val secondarySources: List<ContentRoot> = additionalSourceFiles.map { additionalFile ->
+            JavaSourceRoot(File("testdata/format/$dokkaFormat/$additionalFile"), null)
+        }
+        verifyOutput(
+            (primarySource + secondarySources).toTypedArray(),
+            ".html",
+            format = dokkaFormat
+        ) { model, output ->
+            buildPagesAndReadInto(
+                model,
+                model.members.single().members.filter { it.name == primarySourceClassName },
+                output
+            )
         }
     }
 
