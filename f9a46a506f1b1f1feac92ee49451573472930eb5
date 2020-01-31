@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "381b8b46_af376b9f",
+        "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-01-31T22:57:51Z",
+      "side": 1,
+      "message": "Rewrote the patch to be a lot cleaner. I think this is resolved. PTAL.",
+      "parentUuid": "bb996e81_034113f1",
+      "range": {
+        "startLine": 71,
+        "startChar": 8,
+        "endLine": 71,
+        "endChar": 29
+      },
+      "revId": "f9a46a506f1b1f1feac92ee49451573472930eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "59ebf0de_32debd2a",
         "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
         "patchSetId": 2
@@ -144,6 +168,30 @@
     },
     {
       "key": {
+        "uuid": "261a65eb_16beafef",
+        "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-01-31T22:57:51Z",
+      "side": 1,
+      "message": "Rewrote the patch to be a lot cleaner. I think this is resolved. PTAL.",
+      "parentUuid": "567a5b5c_0cf82221",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 72,
+        "endChar": 39
+      },
+      "revId": "f9a46a506f1b1f1feac92ee49451573472930eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d164f500_4a6d291e",
         "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
         "patchSetId": 2
@@ -188,6 +236,30 @@
       "revId": "f9a46a506f1b1f1feac92ee49451573472930eb5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4793e0f2_232a1911",
+        "filename": "core/src/test/kotlin/format/DacFormatTestCase.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-01-31T22:57:51Z",
+      "side": 1,
+      "message": "Rewrote the patch to be a lot cleaner. I think this is resolved. PTAL.",
+      "parentUuid": "c2f8f3b6_dac870c7",
+      "range": {
+        "startLine": 88,
+        "startChar": 46,
+        "endLine": 88,
+        "endChar": 92
+      },
+      "revId": "f9a46a506f1b1f1feac92ee49451573472930eb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
