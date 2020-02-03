@@ -67,7 +67,7 @@ abstract class DacFormatTestCase {
     }
 
     protected fun verifyDirectory(directory: String) {
-        val directoryFile = File("testdata/format/$dokkaFormat/$directory")
+        val directoryFile = File("testdata/format/dac/$directory")
         verifyModel(
             JavaSourceRoot(directoryFile, null),
             format = dokkaFormat
@@ -81,7 +81,7 @@ abstract class DacFormatTestCase {
                 byLocations.forEach { (loc, node) ->
                     val output = StringBuilder()
                     output.append(tmpFolder.resolve(URI("/").relativize(loc)).toURL().readText())
-                    val expectedFile = File(directoryFile, "${node.first().name}.html")
+                    val expectedFile = File(File(directoryFile, dokkaFormat), "${node.first().name}.html")
                     assertEqualsIgnoringSeparators(expectedFile, output.toString())
                 }
             }
