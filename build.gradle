@@ -4,9 +4,26 @@ allprojects {
     group 'org.jetbrains.dokka'
     version dokka_version
 
-    def repo = {
-        artifactPattern("https://teamcity.jetbrains.com/guestAuth/repository/download/Kotlin_dev_CompilerAllPlugins/[revision]/internal/[module](.[ext])")
-        artifactPattern("https://teamcity.jetbrains.com/guestAuth/repository/download/IntelliJMarkdownParser_Build/[revision]/([module]_[ext]/)[module](.[ext])")
+    def repo1 = {
+        setUrl("https://teamcity.jetbrains.com/guestAuth/repository/download/Kotlin_dev_CompilerAllPlugins")
+
+        patternLayout {
+          artifact("[revision]/internal/[module].([ext])")
+        }
+        metadataSources {
+          artifact()
+        }
+    }
+    def repo2 = {
+        setUrl("https://teamcity.jetbrains.com/guestAuth/repository/download/IntellijMarkdownParser_Build")
+
+        patternLayout {
+          artifact("[revision]/internal/[module].([ext])")
+        }
+        metadataSources {
+          artifact()
+        }
+
     }
 
     buildscript {
@@ -16,11 +33,12 @@ allprojects {
             maven { url "http://dl.bintray.com/kotlin/kotlin-eap" }
             maven { url "https://dl.bintray.com/kotlin/kotlin-dev" }
             maven { url "https://plugins.gradle.org/m2/" }
-            ivy(repo)
+            ivy(repo1)
+            ivy(repo2)
         }
         dependencies {
             classpath 'com.jfrog.bintray.gradle:gradle-bintray-plugin:1.7'
-            classpath 'com.github.jengelman.gradle.plugins:shadow:2.0.1'
+            classpath 'com.github.jengelman.gradle.plugins:shadow:4.0.4'
 
             classpath "com.gradle.publish:plugin-publish-plugin:0.9.10"
         }
@@ -34,7 +52,8 @@ allprojects {
         maven { url "https://dl.bintray.com/kotlin/kotlin-dev" }
         maven { url 'https://jitpack.io' }
         maven { url "https://teamcity.jetbrains.com/guestAuth/repository/download/Kotlin_dev_CompilerAllPlugins/$bundled_kotlin_compiler_version/maven" }
-        ivy(repo)
+        ivy(repo1)
+        ivy(repo2)
         maven { url "https://dl.bintray.com/kotlin/kotlinx.html" }
     }
 }
@@ -63,11 +82,6 @@ def bintrayPublication(project, List<String> _publications) {
             publications = _publications
         }
     })
-}
-
-task wrapper(type: Wrapper) {
-    gradleVersion = '4.2.1'
-    distributionUrl = "https://services.gradle.org/distributions/gradle-$gradleVersion-all.zip"
 }
 
 def versions = DependenciesVersionGetter.getVersions(project, bundled_kotlin_compiler_version)

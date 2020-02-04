@@ -1,5 +1,4 @@
 import com.gradle.publish.DependenciesBuilder
-import org.jetbrains.CorrectShadowPublishing
 
 apply plugin: 'java'
 apply plugin: 'kotlin'
@@ -63,7 +62,6 @@ publishing {
                 classifier "sources"
             }
 
-            CorrectShadowPublishing.configure(publication, project)
         }
     }
 }

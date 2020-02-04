@@ -33,7 +33,7 @@ public class PluginXmlTransformer implements Transformer {
     }
 
     @Override
-    void modifyOutputStream(ZipOutputStream zipOutputStream) {
+    void modifyOutputStream(ZipOutputStream zipOutputStream, boolean preserveFileTimestamps) {
         for (Map.Entry<String, Node> entry : transformedPluginXmlFiles.entrySet()) {
             zipOutputStream.putNextEntry(new ZipEntry(entry.key))
             XmlUtil.serialize(entry.value, zipOutputStream)

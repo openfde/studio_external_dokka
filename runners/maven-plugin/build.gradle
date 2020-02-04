@@ -1,5 +1,4 @@
 import groovy.io.FileType
-import org.jetbrains.CorrectShadowPublishing
 import org.jetbrains.CrossPlatformExec
 
 import java.nio.file.Files
@@ -101,7 +100,6 @@ publishing {
                 classifier "sources"
             }
 
-            CorrectShadowPublishing.configure(publication, project)
         }
     }
 }
