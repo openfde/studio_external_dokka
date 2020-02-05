@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3c0e2d0a_f5626ac4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-02-05T16:22:38Z",
+      "side": 1,
+      "message": "It looks like this change splits one test into several (which is hard to verify just by looking at it and is easier to verify via `diff` or by just trusting the author (although either of those algorithms are less effective if there are other changes)) and then does some other things (which could do with review but are harder to recognize among the renamings).\n\nIt\u0027d be super helpful to add a description into the commit message describing the transformations that this change does (assuming that it\u0027s inconvenient to split the change into two that can be verified independently)",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 8
+      },
+      "revId": "9303e1a4e0bab3080c20d27914577f95e99d9719",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
