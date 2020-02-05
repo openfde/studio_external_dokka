@@ -101,9 +101,31 @@ class DevsiteLayoutHtmlFormatOutputBuilder(
                                 }
                                 sections.forEach {
                                     tr {
-                                        td {
-                                            colSpan = "2"
-                                            metaMarkup(it.children)
+                                        // it.children is expected to have two items
+                                        // First should have 3 children of its own:
+                                        // - NodeRenderContent is the return type
+                                        // - ContentSymbol - ":"
+                                        // - ContentText - " "
+                                        // We want to only use NodeRenderContent in a separate <td> and <code> to get
+                                        // proper formatting in DAC.
+                                        val firstChild = it.children.firstOrNull()
+                                        if (it.children.size == 2 &&
+                                            firstChild is ContentBlock &&
+                                            firstChild.children.size == 3 &&
+                                            firstChild.children[0] is NodeRenderContent &&
+                                            firstChild.children[1] is ContentSymbol &&
+                                            firstChild.children[2] is ContentText
+                                        ) {
+                                            td {
+                                                code {
+                                                    metaMarkup(listOf(firstChild.children[0]))
+                                                }
+                                            }
+                                            td {
+                                                metaMarkup(listOf(it.children[1]))
+                                            }
+                                        } else {
+                                            throw Exception("Unexpected method return section content")
                                         }
                                     }
                                 }
