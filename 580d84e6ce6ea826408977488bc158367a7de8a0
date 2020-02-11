@@ -93,6 +93,30 @@
       "revId": "580d84e6ce6ea826408977488bc158367a7de8a0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "24d1a155_41cb0136",
+        "filename": "core/testdata/format/dac/inheritedMethods/Child.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-11T19:07:49Z",
+      "side": 1,
+      "message": "javac implies @override, but for a reviewer, it is easier to see.",
+      "parentUuid": "1d037994_7a0d31e3",
+      "range": {
+        "startLine": 6,
+        "startChar": 16,
+        "endLine": 6,
+        "endChar": 19
+      },
+      "revId": "580d84e6ce6ea826408977488bc158367a7de8a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
