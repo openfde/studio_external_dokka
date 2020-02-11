@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "990328b4_1651cde9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-11T17:37:26Z",
+      "side": 1,
+      "message": "Do we need this one? It is marked as a dupe of b/136559755",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 14
+      },
+      "revId": "580d84e6ce6ea826408977488bc158367a7de8a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "20bf655e_2bcc5cfc",
+        "filename": "core/testdata/format/dac/inheritedMethods/Child.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-11T17:37:26Z",
+      "side": 1,
+      "message": "add @override",
+      "range": {
+        "startLine": 6,
+        "startChar": 16,
+        "endLine": 6,
+        "endChar": 19
+      },
+      "revId": "580d84e6ce6ea826408977488bc158367a7de8a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
