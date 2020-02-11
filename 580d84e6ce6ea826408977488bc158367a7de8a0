@@ -117,6 +117,30 @@
       "revId": "580d84e6ce6ea826408977488bc158367a7de8a0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed873068_1be4e553",
+        "filename": "core/testdata/format/dac/inheritedMethods/Child.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1520332
+      },
+      "writtenOn": "2020-02-11T19:21:18Z",
+      "side": 1,
+      "message": "I mean, is there any notification in docs that this is an override? I would expect that in kotlin \"override\" would be visible in the docs as one of the \"keyword\"s.\n\nIt doesn\u0027t look like there is. Should we file/fix against that?",
+      "parentUuid": "24d1a155_41cb0136",
+      "range": {
+        "startLine": 6,
+        "startChar": 16,
+        "endLine": 6,
+        "endChar": 19
+      },
+      "revId": "580d84e6ce6ea826408977488bc158367a7de8a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
