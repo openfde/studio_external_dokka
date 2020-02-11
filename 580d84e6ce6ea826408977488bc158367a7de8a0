@@ -141,6 +141,30 @@
       "revId": "580d84e6ce6ea826408977488bc158367a7de8a0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "612b4588_c44c471e",
+        "filename": "core/testdata/format/dac/inheritedMethods/Child.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-11T21:41:51Z",
+      "side": 1,
+      "message": "To the end user of the class, it does not really matter if a method is override or not, you still consume it the same way.\n\nIt is mostly helpful when reading the source code. We do enforce having @override in java via error-prone and for kotlin override check is built into koltin compiler.\n\nDoes that make sense?",
+      "parentUuid": "ed873068_1be4e553",
+      "range": {
+        "startLine": 6,
+        "startChar": 16,
+        "endLine": 6,
+        "endChar": 19
+      },
+      "revId": "580d84e6ce6ea826408977488bc158367a7de8a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
