@@ -158,6 +158,10 @@ open class JavaLayoutHtmlFormatOutputBuilder(
             is ContentSection -> {
             }
             is ScriptBlock -> script(content.type, content.src) {}
+            is ContentMathJax -> {
+                // TODO: need to unescape - this is escaped on doc generation
+               +"<devsite-mathjax config=\"TeX-AMS_SVG\"></devsite-mathjax>"
+            }
             is ContentBlock -> contentNodesToMarkup(content.children, contextUri)
         }
     }
