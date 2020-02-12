@@ -124,6 +124,8 @@ class ContentTableCell(val colspan: String? = null, val rowspan: String? = null)
 
 class ContentSpecialReference() : ContentBlock()
 
+class ContentMathJax() : ContentBlock()
+
 open class ContentBlockCode(val language: String = "") : ContentBlock()
 class ContentBlockSampleCode(language: String = "kotlin", val importsBlock: ContentBlockCode = ContentBlockCode(language)) : ContentBlockCode(language)
 

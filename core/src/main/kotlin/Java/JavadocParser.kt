@@ -115,6 +115,10 @@ class JavadocParser(
         var attrName: String? = null
         var attrDesc: Content? = null
         var attr: DocumentationNode? = null
+
+        /**
+         * Inline doc tags are not processed here, and are instead handled in [convertInlineDocTag].
+         */
         docComment.tags.forEach { tag ->
             when (tag.name.toLowerCase()) {
                 "see" -> result.convertSeeTag(tag)
@@ -247,6 +251,8 @@ class JavadocParser(
     }
 
     private fun ContentBlock.convertJavadocElements(elements: Iterable<PsiElement>, element: PsiNamedElement) {
+
+        // Jsoup.parse will remove non-standard HTML tags (like <devsite-mathjax> and others used by devsite)
         val doc = Jsoup.parse(expandAllForElements(elements, element))
         doc.body().childNodes().forEach {
             convertHtmlNode(it)?.let { append(it) }
@@ -257,6 +263,8 @@ class JavadocParser(
     }
 
     private fun ContentBlock.convertJavadocElementsToAttrDesc(elements: Iterable<PsiElement>, element: PsiNamedElement) {
+
+        // Jsoup.parse will remove non-standard HTML tags (like <devsite-mathjax> and others used by devsite)
         val doc = Jsoup.parse(expandAllForElements(elements, element))
         doc.body().childNodes().forEach {
             convertHtmlNode(it)?.let {
@@ -350,6 +358,10 @@ class JavadocParser(
         "h4" -> ContentHeading(4)
         "h5" -> ContentHeading(5)
         "h6" -> ContentHeading(6)
+
+        "devsite-mathjax" -> {
+            ContentMathJax()
+        }
 
         "div" -> {
             val divClass = element.attr("class")
@@ -483,9 +495,9 @@ class JavadocParser(
             }
         }
 
-        // Loads MathJax script from local source, which then updates MathJax HTML code
+        // Loads MathJax script using a custom devsite tag, which then updates MathJax HTML code
         "usesMathJax" -> {
-            "<script src=\"/_static/js/managed/mathjax/MathJax.js?config=TeX-AMS_SVG\"></script>"
+            "<devsite-mathjax config=\"TeX-AMS_SVG\"></devsite-mathjax>"
         }
 
         else -> tag.text

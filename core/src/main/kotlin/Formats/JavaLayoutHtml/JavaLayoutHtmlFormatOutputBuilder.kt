@@ -158,6 +158,9 @@ open class JavaLayoutHtmlFormatOutputBuilder(
             is ContentSection -> {
             }
             is ScriptBlock -> script(content.type, content.src) {}
+            is ContentMathJax -> {
+               +"<devsite-mathjax config=\"TeX-AMS_SVG\"></devsite-mathjax>"
+            }
             is ContentBlock -> contentNodesToMarkup(content.children, contextUri)
         }
     }
