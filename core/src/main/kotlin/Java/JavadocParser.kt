@@ -485,7 +485,7 @@ class JavadocParser(
 
         // Loads MathJax script from local source, which then updates MathJax HTML code
         "usesMathJax" -> {
-            "<script src=\"/_static/js/managed/mathjax/MathJax.js?config=TeX-AMS_SVG\"></script>"
+            "<devsite-mathjax config=\"TeX-AMS_SVG\"></devsite-mathjax>"
         }
 
         else -> tag.text
