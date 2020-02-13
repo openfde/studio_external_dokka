@@ -177,11 +177,7 @@ class DevsiteLayoutHtmlFormatOutputBuilder(
                             }
                             ul(classes = "nolist") {
                                 sections.forEach {
-                                    li {
-                                        code {
-                                            metaMarkup(it.children)
-                                        }
-                                    }
+                                    metaMarkup(it.children)
                                 }
                             }
                         }

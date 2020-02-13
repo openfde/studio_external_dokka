@@ -252,11 +252,17 @@ class DescriptorDocumentationParser @Inject constructor(
         val subjectName = seeTag.getSubjectName()
         if (subjectName != null) {
             val section = findSectionByTag(sectionName) ?: addSection(sectionName, null)
+            if (section.children.size < 1) {
+                section.children.add(ContentUnorderedList())
+            }
+            val ul = section.children[0] as ContentUnorderedList
             val link = linkResolver.resolveContentLink(descriptor, subjectName)
             link.append(ContentText(subjectName))
-            val para = ContentParagraph()
-            para.append(link)
-            section.append(para)
+            val li = ContentListItem()
+            val code = ContentCode()
+            li.append(code)
+            code.append(link)
+            ul.append(li)
         }
     }
 
