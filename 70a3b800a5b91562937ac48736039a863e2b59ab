@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8a1a0d4d_476f01ed",
+        "filename": "runners/gradle-plugin/build.gradle",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-14T01:32:32Z",
+      "side": 1,
+      "message": "Unnecessary new line.",
+      "revId": "70a3b800a5b91562937ac48736039a863e2b59ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
