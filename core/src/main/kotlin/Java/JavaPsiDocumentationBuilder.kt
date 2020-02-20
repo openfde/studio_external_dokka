@@ -85,6 +85,13 @@ class JavaPsiDocumentationBuilder : JavaDocumentationBuilder {
 
     fun appendClasses(packageNode: DocumentationNode, classes: Array<PsiClass>) {
         packageNode.appendChildren(classes) { build() }
+
+        classes.forEach {
+            val superClass = it.superClass
+            if (superClass != null && !skipElement(superClass)) {
+                 packageNode.appendChildren(superClass.methods, RefKind.InheritedMember) { build() }
+            }
+        }
     }
 
     fun register(element: PsiElement, node: DocumentationNode) {
@@ -205,14 +212,24 @@ class JavaPsiDocumentationBuilder : JavaDocumentationBuilder {
             isException() -> NodeKind.Exception
             else -> NodeKind.Class
         }
+
         val node = nodeForElement(this, kind)
         superTypes.filter { !ignoreSupertype(it) }.forEach {
             node.appendType(it, NodeKind.Supertype)
             val superClass = it.resolve()
             if (superClass != null) {
+                val parentNode = it.build(NodeKind.Class)
                 link(superClass, node, RefKind.Inheritor)
+                link(this, parentNode, RefKind.Superclass)
+
+                node.appendChildren(superClass.methods, RefKind.InheritedMember) {
+                    val child = build()
+                    child.addReferenceTo(parentNode, RefKind.Owner)
+                    return@appendChildren child
+                }
             }
         }
+
         var methodsAndConstructors = methods
 
         if (constructors.isEmpty()) {
@@ -221,6 +238,7 @@ class JavaPsiDocumentationBuilder : JavaDocumentationBuilder {
             val factory = JavaPsiFacade.getElementFactory(this.project)
             methodsAndConstructors += factory.createMethodFromText("public $name() {}", this)
         }
+
         node.appendDetails(typeParameters) { build() }
         node.appendMembers(methodsAndConstructors) { build() }
         node.appendMembers(fields) { build() }
@@ -231,8 +249,8 @@ class JavaPsiDocumentationBuilder : JavaDocumentationBuilder {
 
     fun PsiClass.isException() = InheritanceUtil.isInheritor(this, "java.lang.Throwable")
 
-    fun ignoreSupertype(psiType: PsiClassType): Boolean = false
-//            psiType.isClass("java.lang.Enum") || psiType.isClass("java.lang.Object")
+    fun ignoreSupertype(psiType: PsiClassType): Boolean =
+            psiType.isClass("java.lang.Enum") || psiType.isClass("java.lang.Object")
 
     fun PsiClassType.isClass(qName: String): Boolean {
         val shortName = qName.substringAfterLast('.')
