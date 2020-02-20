@@ -31,8 +31,8 @@ class JavaLayoutHtmlFormatGenerator @Inject constructor(
     override fun tryGetContainerUri(node: DocumentationNode): URI? {
         return when (node.kind) {
             NodeKind.Module -> URI("/").resolve(node.name + "/")
-            NodeKind.Package -> tryGetContainerUri(node.getOwnerOrReport())?.resolve(node.name.replace('.', '/') + '/')
-            in NodeKind.classLike -> tryGetContainerUri(node.getOwnerOrReport())?.resolve("${node.classNodeNameWithOuterClass()}.html")
+            NodeKind.Package -> tryGetContainerUri(node.owner!!)?.resolve(node.name.replace('.', '/') + '/')
+            in NodeKind.classLike -> tryGetContainerUri(node.owner!!)?.resolve("${node.classNodeNameWithOuterClass()}.html")
             else -> null
         }
     }
