@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6476b4ff_58da52c6",
+        "filename": "core/src/main/kotlin/Formats/JavaLayoutHtml/JavaLayoutHtmlGenerator.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-20T22:28:13Z",
+      "side": 1,
+      "message": "Please add comments what this does and why we cannot just pass in null to testDeferredBackgroundTinting",
+      "range": {
+        "startLine": 34,
+        "startChar": 12,
+        "endLine": 35,
+        "endChar": 165
+      },
+      "revId": "d29de8a243ad494c8228a4175f1dcec450457f61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc980e5b_d650f915",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-20T22:28:13Z",
+      "side": 1,
+      "message": "Add a comment what parent node means in this context and why we need to add additional link below.",
+      "range": {
+        "startLine": 219,
+        "startChar": 16,
+        "endLine": 219,
+        "endChar": 26
+      },
+      "revId": "d29de8a243ad494c8228a4175f1dcec450457f61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6936762b_b5ab320d",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-20T22:28:13Z",
+      "side": 1,
+      "message": "Unrelated new line. Please remove.",
+      "range": {
+        "startLine": 240,
+        "startChar": 0,
+        "endLine": 240,
+        "endChar": 0
+      },
+      "revId": "d29de8a243ad494c8228a4175f1dcec450457f61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6511bf25_b098dc9c",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-20T22:28:13Z",
+      "side": 1,
+      "message": "What happened here? Is this something that tiem@ forked at some point?\n\nAdditionally, how did we decide to hide these two classes? Doclava today does document `extends Object` e.g. https://developer.android.com/reference/androidx/appcompat/view/ActionMode?hl\u003den",
+      "revId": "d29de8a243ad494c8228a4175f1dcec450457f61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
