@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cef6f6b6_4f61e604",
+        "filename": "core/testdata/format/dac/inheritedMethods/dac-as-java/Child.html",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-02-20T20:02:23Z",
+      "side": 1,
+      "message": "There is a known issue here that the a href isn\u0027t correctly linking. I will fix that in a follow up CL.",
+      "revId": "bd6cb0af981cc088293bb9de8fe617129306873a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
