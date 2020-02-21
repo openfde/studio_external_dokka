@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "096aa7d9_131a9346",
+        "filename": "core/src/main/kotlin/Formats/JavaLayoutHtml/JavaLayoutHtmlGenerator.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-02-21T19:02:29Z",
+      "side": 1,
+      "message": "Sorry this was vestigial from earlier testing. Reverted.",
+      "parentUuid": "6476b4ff_58da52c6",
+      "range": {
+        "startLine": 34,
+        "startChar": 12,
+        "endLine": 35,
+        "endChar": 165
+      },
+      "revId": "d29de8a243ad494c8228a4175f1dcec450457f61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cc980e5b_d650f915",
         "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "d29de8a243ad494c8228a4175f1dcec450457f61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5ec5ef0_ae49fca6",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-02-21T19:02:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cc980e5b_d650f915",
+      "range": {
+        "startLine": 219,
+        "startChar": 16,
+        "endLine": 219,
+        "endChar": 26
+      },
+      "revId": "d29de8a243ad494c8228a4175f1dcec450457f61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "b88a993d_7562f947",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-02-21T19:02:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6936762b_b5ab320d",
+      "range": {
+        "startLine": 240,
+        "startChar": 0,
+        "endLine": 240,
+        "endChar": 0
+      },
+      "revId": "d29de8a243ad494c8228a4175f1dcec450457f61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6511bf25_b098dc9c",
         "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
         "patchSetId": 2
@@ -85,6 +157,24 @@
       "revId": "d29de8a243ad494c8228a4175f1dcec450457f61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "08e105d9_d4514044",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-02-21T19:02:29Z",
+      "side": 1,
+      "message": "I\u0027m not sure of the history. But you\u0027re totally right, this makes the Dokka asJava docs differ from the Doclava docs. I\u0027ve reverted the change.\n\nHowever the current implementation has \"implements java.lang.Object\" instead of \"extends\" which is also not great. Filed b/149999628",
+      "parentUuid": "6511bf25_b098dc9c",
+      "revId": "d29de8a243ad494c8228a4175f1dcec450457f61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
