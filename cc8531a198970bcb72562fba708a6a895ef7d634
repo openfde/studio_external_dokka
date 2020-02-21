@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1c2ab99a_dfc351fc",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-02-21T20:54:35Z",
+      "side": 1,
+      "message": "Can you add a comment what exactly we are doing here?\n\nIt seems to add super class methods to the packageNode, why is it not being added to the the classes themselves?",
+      "range": {
+        "startLine": 92,
+        "startChar": 17,
+        "endLine": 92,
+        "endChar": 43
+      },
+      "revId": "cc8531a198970bcb72562fba708a6a895ef7d634",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
