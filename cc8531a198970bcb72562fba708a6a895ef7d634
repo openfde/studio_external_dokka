@@ -22,6 +22,30 @@
       "revId": "cc8531a198970bcb72562fba708a6a895ef7d634",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "95a199c6_1de5bde2",
+        "filename": "core/src/main/kotlin/Java/JavaPsiDocumentationBuilder.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-02-21T21:03:37Z",
+      "side": 1,
+      "message": "I had forgotten why I added this, so I tested without and the tests all still pass so I removed it.",
+      "parentUuid": "1c2ab99a_dfc351fc",
+      "range": {
+        "startLine": 92,
+        "startChar": 17,
+        "endLine": 92,
+        "endChar": 43
+      },
+      "revId": "cc8531a198970bcb72562fba708a6a895ef7d634",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
