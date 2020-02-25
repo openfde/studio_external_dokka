@@ -44,6 +44,11 @@ class DacFormatTest: DacFormatTestCase() {
         verifyBothFormats("inheritedMethods")
     }
 
+    @Test
+    fun javaAbstractAndInterface() {
+        verifyBothFormats("javaAbstractAndInterface")
+    }
+
     @Test fun javaMethodVisibilities() {
         verifyBothFormats("javaMethodVisibilities")
     }
