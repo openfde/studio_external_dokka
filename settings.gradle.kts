@@ -27,3 +27,6 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
+
+include(":plugins:dac")
+include(":plugins:dac-as-java")
