@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "945237a4_df84777c",
+        "filename": "plugins/dac-as-java/build.gradle.kts",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1370655
+      },
+      "writtenOn": "2020-03-06T19:03:48Z",
+      "side": 1,
+      "message": "should this be dacAsJavaPlugin?",
+      "range": {
+        "startLine": 3,
+        "startChar": 36,
+        "endLine": 3,
+        "endChar": 54
+      },
+      "revId": "ed86511a65c95dcdae4eb9a7c6d74ebb673e3f74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df85f7f0_2932a059",
+        "filename": "plugins/dac/build.gradle.kts",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1370655
+      },
+      "writtenOn": "2020-03-06T19:03:48Z",
+      "side": 1,
+      "message": "should this be dacPlugin?",
+      "range": {
+        "startLine": 3,
+        "startChar": 36,
+        "endLine": 3,
+        "endChar": 46
+      },
+      "revId": "ed86511a65c95dcdae4eb9a7c6d74ebb673e3f74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "51039d5a_3a310a6c",
+        "filename": "plugins/dac/src/main/resources/META-INF/services/org.jetbrains.dokka.plugability.DokkaPlugin",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1370655
+      },
+      "writtenOn": "2020-03-06T19:03:48Z",
+      "side": 1,
+      "message": "should this be `dac`?",
+      "range": {
+        "startLine": 1,
+        "startChar": 18,
+        "endLine": 1,
+        "endChar": 27
+      },
+      "revId": "ed86511a65c95dcdae4eb9a7c6d74ebb673e3f74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ecc69be6_df9afbdb",
+        "filename": "settings.gradle.kts",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1370655
+      },
+      "writtenOn": "2020-03-06T19:03:48Z",
+      "side": 1,
+      "message": "should we put these at the top with the other includes?",
+      "revId": "ed86511a65c95dcdae4eb9a7c6d74ebb673e3f74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
