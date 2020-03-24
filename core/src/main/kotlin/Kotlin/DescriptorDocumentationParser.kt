@@ -245,19 +245,22 @@ class DescriptorDocumentationParser @Inject constructor(
             ?: arrayOf()
 
     private fun MutableContent.addTagToSeeAlso(descriptor: DeclarationDescriptor, seeTag: KDocTag) {
-        addTagToSection(seeTag, descriptor, "See Also")
+        val subjectName = seeTag.getSubjectName() ?: throw Exception("Trying to add broken see tag to $descriptor")
+        val section  = findSectionByTag("See Also") ?: addSection("See Also", null)
+        val link = linkResolver.resolveContentLink(descriptor, subjectName)
+        link.append(ContentText(subjectName))
+        section.append(link)
     }
 
     private fun MutableContent.addTagToSection(seeTag: KDocTag, descriptor: DeclarationDescriptor, sectionName: String) {
-        val subjectName = seeTag.getSubjectName()
-        if (subjectName != null) {
-            val section = findSectionByTag(sectionName) ?: addSection(sectionName, null)
-            val link = linkResolver.resolveContentLink(descriptor, subjectName)
-            link.append(ContentText(subjectName))
-            val para = ContentParagraph()
-            para.append(link)
-            section.append(para)
-        }
+        val subjectName = seeTag.getSubjectName() ?: return
+        val section = findSectionByTag(sectionName)!!
+        val link = linkResolver.resolveContentLink(descriptor, subjectName)
+        link.append(ContentText(subjectName))
+        val para = ContentParagraph()
+        para.append(link)
+        section.append(para)
+        //throw Exception("trying to add tag $seeTag to a nonexistant section $sectionName!")
     }
 
     private fun KDocTag.getAttr(descriptor: DeclarationDescriptor): DocumentationNode? {
