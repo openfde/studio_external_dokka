@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cca4c048_d1c8878e",
+        "filename": "core/testdata/format/see.html",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-03-24T23:50:43Z",
+      "side": 1,
+      "message": "This will combine the two see links into a single line, that does not seem right. If you look at what doclava does, it puts every see item in a \u003cli\u003e tag which makes it have one item per line.",
+      "revId": "5bf21b88326aca318de01a89db5f54b8ee7e0542",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
