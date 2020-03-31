@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b112bcfa_68eb1c74",
+        "filename": "core/testdata/format/dac/javaSeeTag/dac-as-java/Bar.html",
+        "patchSetId": 3
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1520332
+      },
+      "writtenOn": "2020-03-31T14:16:34Z",
+      "side": 1,
+      "message": "You may notice that there is no corresponding change in dac-as-java/Foo.html.\nThis is because that functionality (documenting java as-java) appears to be entirely broken and I cannot figure out how to fix it. It will probably have to be a seperate CL.",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 125
+      },
+      "revId": "7322180bd744c32b47f74c76b40e38916f931341",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "51de4677_a39f404d",
+        "filename": "core/testdata/format/see.html",
+        "patchSetId": 3
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1520332
+      },
+      "writtenOn": "2020-03-31T14:16:34Z",
+      "side": 1,
+      "message": "This is wrong, but I\u0027m assuming we don\u0027t care about this non-dac-format test. Because the java non-dac-format tests are all disabled and terribly broken.",
+      "range": {
+        "startLine": 42,
+        "startChar": 0,
+        "endLine": 42,
+        "endChar": 56
+      },
+      "revId": "7322180bd744c32b47f74c76b40e38916f931341",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
