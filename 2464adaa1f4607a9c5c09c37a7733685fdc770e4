@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "141cc6ce_3220e97c",
+        "filename": "core/testdata/format/dac/javaSeeTag/dac-as-java/Bar.html",
+        "patchSetId": 4
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1520332
+      },
+      "writtenOn": "2020-03-31T14:23:34Z",
+      "side": 1,
+      "message": "Again, dac-as-java/Foo.html is broken.",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 125
+      },
+      "revId": "2464adaa1f4607a9c5c09c37a7733685fdc770e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76c0c71d_aa52d1b5",
+        "filename": "core/testdata/format/see.html",
+        "patchSetId": 4
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1520332
+      },
+      "writtenOn": "2020-03-31T14:23:34Z",
+      "side": 1,
+      "message": "I believe this is the desired result for this test.",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 48
+      },
+      "revId": "2464adaa1f4607a9c5c09c37a7733685fdc770e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
