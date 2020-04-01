@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9fdd37a1_c8e31963",
+        "filename": "core/src/main/kotlin/Formats/DacHtmlFormat.kt",
+        "patchSetId": 5
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-04-01T17:44:30Z",
+      "side": 1,
+      "message": "Can you add a comment about how See Also tags end up generated with these different types?\n\nShould this be an if/else?",
+      "revId": "702271ce4e5afb8db51c04f4b1f10d3bff93f066",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
