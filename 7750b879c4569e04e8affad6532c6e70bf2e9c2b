@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "41e2cdc7_bded9f68",
+        "filename": "core/src/main/kotlin/Formats/JavaLayoutHtml/JavaLayoutHtmlFormatOutputBuilder.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1520332
+      },
+      "writtenOn": "2020-04-07T13:41:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d4b94720_6a3814ce",
+      "revId": "7750b879c4569e04e8affad6532c6e70bf2e9c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f8dd1fdf_fe4ff6e2",
         "filename": "core/src/test/kotlin/format/DacFormatTest.kt",
         "patchSetId": 1
@@ -33,6 +51,24 @@
       "revId": "7750b879c4569e04e8affad6532c6e70bf2e9c2b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "777e30db_c1a42a97",
+        "filename": "core/src/test/kotlin/format/DacFormatTest.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1520332
+      },
+      "writtenOn": "2020-04-07T13:41:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f8dd1fdf_fe4ff6e2",
+      "revId": "7750b879c4569e04e8affad6532c6e70bf2e9c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
