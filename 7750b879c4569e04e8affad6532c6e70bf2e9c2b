@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d4b94720_6a3814ce",
+        "filename": "core/src/main/kotlin/Formats/JavaLayoutHtml/JavaLayoutHtmlFormatOutputBuilder.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-04-07T13:34:37Z",
+      "side": 1,
+      "message": "add spaces around \u003d",
+      "revId": "7750b879c4569e04e8affad6532c6e70bf2e9c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f8dd1fdf_fe4ff6e2",
+        "filename": "core/src/test/kotlin/format/DacFormatTest.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-04-07T13:34:37Z",
+      "side": 1,
+      "message": "extra parens?",
+      "revId": "7750b879c4569e04e8affad6532c6e70bf2e9c2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
