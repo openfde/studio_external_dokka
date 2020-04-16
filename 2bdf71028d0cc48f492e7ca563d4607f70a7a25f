@@ -52,6 +52,24 @@
       "revId": "2bdf71028d0cc48f492e7ca563d4607f70a7a25f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52601f23_00096fb4",
+        "filename": "busytown.gradle",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1344433
+      },
+      "writtenOn": "2020-04-16T22:00:34Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "866ddf0c_b3033fe5",
+      "revId": "2bdf71028d0cc48f492e7ca563d4607f70a7a25f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
