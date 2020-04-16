@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5e202d22_0dc28931",
+        "filename": "busytown.gradle",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1137668
+      },
+      "writtenOn": "2020-04-16T21:56:27Z",
+      "side": 1,
+      "message": "Do we need two copies of the maven repo?\n\nAlternatively we can move the repo specified here: https://android-review.googlesource.com/c/platform/external/dokka/+/1288015/1/build.gradle#105",
+      "revId": "2bdf71028d0cc48f492e7ca563d4607f70a7a25f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
