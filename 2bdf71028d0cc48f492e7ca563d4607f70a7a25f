@@ -34,6 +34,24 @@
       "revId": "2bdf71028d0cc48f492e7ca563d4607f70a7a25f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "866ddf0c_b3033fe5",
+        "filename": "busytown.gradle",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1086749
+      },
+      "writtenOn": "2020-04-16T21:58:57Z",
+      "side": 1,
+      "message": "I prefer that we dont touch dokka upstream build files. It is best not to diverge. There is little cost to creating this copy.",
+      "parentUuid": "5e202d22_0dc28931",
+      "revId": "2bdf71028d0cc48f492e7ca563d4607f70a7a25f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
