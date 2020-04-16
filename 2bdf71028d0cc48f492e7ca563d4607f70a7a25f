@@ -16,6 +16,24 @@
       "revId": "2bdf71028d0cc48f492e7ca563d4607f70a7a25f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f4244622_5ecf0dce",
+        "filename": "busytown.gradle",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1344433
+      },
+      "writtenOn": "2020-04-16T21:58:16Z",
+      "side": 1,
+      "message": "These are the uncompressed artifacts that can be consumed as a maven repository.\n\nThe other task packages everything as a single Zip file.",
+      "parentUuid": "5e202d22_0dc28931",
+      "revId": "2bdf71028d0cc48f492e7ca563d4607f70a7a25f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
