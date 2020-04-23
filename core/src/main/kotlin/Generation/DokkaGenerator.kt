@@ -167,7 +167,7 @@ fun buildDocumentationModule(injector: Injector,
 
     val javaFiles = coreEnvironment.getJavaSourceFiles().filter(filesToDocumentFilter)
     with(injector.getInstance(JavaDocumentationBuilder::class.java)) {
-        javaFiles.map { appendFile(it, documentationModule, packageDocs.packageContent) }
+        javaFiles.sortedByDescending { it.name }.map { appendFile(it, documentationModule, packageDocs.packageContent) }
     }
 }
 

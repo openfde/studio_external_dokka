@@ -1,4 +1,4 @@
-public class Parent {
+public class Parent extends Context {
     /**
      * Do a superclass foo
      */

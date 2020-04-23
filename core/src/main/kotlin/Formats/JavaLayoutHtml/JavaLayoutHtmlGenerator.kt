@@ -38,25 +38,29 @@ class JavaLayoutHtmlFormatGenerator @Inject constructor(
     }
 
     override fun tryGetMainUri(node: DocumentationNode): URI? {
-        return when (node.kind) {
-            NodeKind.Package -> tryGetContainerUri(node)?.resolve("package-summary.html")
-            in NodeKind.classLike -> tryGetContainerUri(node)?.resolve("#")
-            in NodeKind.memberLike -> {
-                val owner = if (node.owner?.kind != NodeKind.ExternalClass) node.owner else node.owner?.owner
-                if (owner!!.kind in classLike &&
-                        (node.kind == NodeKind.CompanionObjectProperty || node.kind == NodeKind.CompanionObjectFunction) &&
-                        owner.companion != null
-                ) {
-                    val signature = node.detail(NodeKind.Signature)
-                    val originalFunction = owner.companion!!.members.first { it.detailOrNull(NodeKind.Signature)?.name == signature.name }
-                    tryGetMainUri(owner.companion!!)?.resolveInPage(originalFunction)
-                } else {
-                    tryGetMainUri(owner)?.resolveInPage(node)
+        try {
+            return when (node.kind) {
+                NodeKind.Package -> tryGetContainerUri(node)?.resolve("package-summary.html")
+                in NodeKind.classLike -> tryGetContainerUri(node)?.resolve("#")
+                in NodeKind.memberLike -> {
+                    val owner = if (node.owner?.kind != NodeKind.ExternalClass) node.owner else node.owner?.owner
+                    if (owner!!.kind in classLike &&
+                            (node.kind == NodeKind.CompanionObjectProperty || node.kind == NodeKind.CompanionObjectFunction) &&
+                            owner.companion != null
+                    ) {
+                        val signature = node.detail(NodeKind.Signature)
+                        val originalFunction = owner.companion!!.members.first { it.detailOrNull(NodeKind.Signature)?.name == signature.name }
+                        tryGetMainUri(owner.companion!!)?.resolveInPage(originalFunction)
+                    } else {
+                        tryGetMainUri(owner)?.resolveInPage(node)
+                    }
                 }
+                NodeKind.TypeParameter, NodeKind.Parameter -> node.path.asReversed().drop(1).firstNotNullResult(this::tryGetMainUri)?.resolveInPage(node)
+                NodeKind.AllTypes -> outlineRootUri(node).resolve ("classes.html")
+                else -> null
             }
-            NodeKind.TypeParameter, NodeKind.Parameter -> node.path.asReversed().drop(1).firstNotNullResult(this::tryGetMainUri)?.resolveInPage(node)
-            NodeKind.AllTypes -> outlineRootUri(node).resolve ("classes.html")
-            else -> null
+        } catch (e: Exception) {
+            return null
         }
     }
 
