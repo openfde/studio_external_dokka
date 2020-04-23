@@ -85,6 +85,13 @@ class JavaPsiDocumentationBuilder : JavaDocumentationBuilder {
 
     fun appendClasses(packageNode: DocumentationNode, classes: Array<PsiClass>) {
         packageNode.appendChildren(classes) { build() }
+
+//        classes.forEach {
+//            val superClass = it.superClass
+//            if (superClass != null && !skipElement(superClass)) {
+//                packageNode.appendChildren(superClass.methods, RefKind.InheritedMember) { build() }
+//            }
+//        }
     }
 
     fun register(element: PsiElement, node: DocumentationNode) {
@@ -206,10 +213,30 @@ class JavaPsiDocumentationBuilder : JavaDocumentationBuilder {
             else -> NodeKind.Class
         }
         val node = nodeForElement(this, kind)
+        val packageName =  (this.containingFile as PsiJavaFile).getPackageName()
         superTypes.filter { !ignoreSupertype(it) }.forEach { superType ->
             node.appendType(superType, NodeKind.Supertype)
             val superClass = superType.resolve()
-            if (superClass != null) {
+
+            if (superClass != null && superClass.qualifiedName != "java.lang.Object") {
+                // parentNode is the actual DocumentationNode of this class's supertype
+                // It is necessary to create documentation links back to the superclass from inherited methods
+                var parentNode = refGraph.lookup(superType.typeSignature())
+
+                if (parentNode == null) {
+                    // The order that classes are processed in is variable. For the case when parentNode is null
+                    // (meaning it hasn't been processed yet) we need to build it and link it to the packageNode before
+                    // we can build documentation against it
+                    parentNode = superClass.build()
+                    refGraph.link(parentNode, packageName, RefKind.Owner)
+                }
+
+                node.appendChildren(superClass.methods, RefKind.InheritedMember) {
+                    val child = build()
+                    child.addReferenceTo(parentNode, RefKind.Owner)
+                    return@appendChildren child
+                }
+
                 link(superClass, node, RefKind.Inheritor)
             }
         }
