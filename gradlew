@@ -66,6 +66,19 @@ esac
 
 CLASSPATH=$APP_HOME/gradle/wrapper/gradle-wrapper.jar
 
+# --------- Dokka-specific code needed for java. ------------------
+
+# override JAVA_HOME to ensure deterministic results
+if [ $darwin == "true" ]; then
+    plat="darwin"
+else
+    plat="linux"
+fi
+
+export JAVA_HOME="$APP_HOME/../../prebuilts/jdk/jdk8/$plat-x86"
+
+# ----------------------------------------------------------------------------
+
 # Determine the Java command to use to start the JVM.
 if [ -n "$JAVA_HOME" ] ; then
     if [ -x "$JAVA_HOME/jre/sh/java" ] ; then
