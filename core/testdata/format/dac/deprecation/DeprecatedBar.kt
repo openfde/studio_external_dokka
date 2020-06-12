@@ -6,12 +6,13 @@ class Bar {
     /**
      * @deprecated Use {@link #replacementBarMethod()} instead.
      */
-    @Deprecated
+    @Deprecated("Obsolete method", ReplaceWith("replacementBarMethod()"))
     fun goodBarMethod(): DeprecatedBar { return DeprecatedBar() }
 }
 
 /**
  * @deprecated Use {@link #Bar} instead.
  */
+@Deprecated("Obsolete class", ReplaceWith("Bar"))
 @Deprecated
 class DeprecatedBar
