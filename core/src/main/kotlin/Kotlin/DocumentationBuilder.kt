@@ -627,6 +627,9 @@ class DocumentationBuilder
     fun TypeAliasDescriptor.build(external: Boolean = false): DocumentationNode {
         val node = nodeForDescriptor(this, NodeKind.TypeAlias)
 
+        //val pkg = getPackage(this)
+        //pkg.append(node)
+
         if (!external) {
             node.appendAnnotations(this)
         }

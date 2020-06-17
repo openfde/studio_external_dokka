@@ -80,6 +80,16 @@ enum class NodeKind {
 open class DocumentationNode(val name: String,
                              content: Content,
                              val kind: NodeKind) {
+    init {
+//      if (kind == NodeKind.TypeAlias) {
+//        throw Exception("Found where the TypeAlias comes from")
+//      }
+/*
+      if (kind == NodeKind.TypeAliasUnderlyingType) {
+        throw Exception("Found where the TypeAliasUnderlyingType comes from")
+      }
+*/
+    }
 
     private val references = LinkedHashSet<DocumentationReference>()
 
@@ -132,7 +142,8 @@ open class DocumentationNode(val name: String,
         get() = hiddenLinks(NodeKind.Attribute)
     val supertypes: List<DocumentationNode>
         get() = details(NodeKind.Supertype)
-    val signatureName = detailOrNull(NodeKind.Signature)?.name
+    val signatureName: String?
+        get() = detailOrNull(NodeKind.Signature)?.name
 
     val superclassType: DocumentationNode?
         get() = when (kind) {
@@ -153,6 +164,9 @@ open class DocumentationNode(val name: String,
 
     // TODO: Should we allow node mutation? Model merge will copy by ref, so references are transparent, which could nice
     fun addReferenceTo(to: DocumentationNode, kind: RefKind) {
+        if (this.kind == NodeKind.Class) {
+            throw Exception("Found where class references come from: adding ref from " + this + " to " + to + " of type " + kind)
+        }
         references.add(DocumentationReference(this, to, kind))
     }
 

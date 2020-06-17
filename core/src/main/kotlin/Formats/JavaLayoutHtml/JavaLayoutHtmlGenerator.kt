@@ -32,7 +32,42 @@ class JavaLayoutHtmlFormatGenerator @Inject constructor(
         return when (node.kind) {
             NodeKind.Module -> URI("/").resolve(node.name + "/")
             NodeKind.Package -> tryGetContainerUri(node.getOwnerOrReport())?.resolve(node.name.replace('.', '/') + '/')
-            in NodeKind.classLike -> tryGetContainerUri(node.getOwnerOrReport())?.resolve("${node.classNodeNameWithOuterClass()}.html")
+            /*NodeKind.QualifiedName -> {
+                URI("/").resolve(node.name.replace('.', '/'))
+            }*/
+            NodeKind.TypeAlias -> {
+                //System.out.println("References leaving " + node + " = " + node.allReferences())
+                //val sigName = node.detail(NodeKind.Signature)
+                //val result = URI("/").resolve(sigName.name.replace('.', '/') + ".html")
+                val result = URI("/").resolve(node.signatureName?.replace('.', '/') + ".html")
+
+                //System.out.println("Jeff TypeAlias " + node + " returning uri " + result)
+
+/*
+                System.out.println("Jeff trying to get container uri for " + node)
+                val underlyingTypes = node.details(NodeKind.TypeAliasUnderlyingType)
+                System.out.println("Jeff underlying types of " + node + " = " + underlyingTypes)
+                val underlyingType = underlyingTypes.single()
+                val resolveds = underlyingType.details(NodeKind.QualifiedName)
+                System.out.println("Jeff resolutions of " + node + " are " + resolveds)
+                val resolved = resolveds.single()
+                System.out.println("Jeff resolution of " + node + " = " + resolved)
+                System.out.println("References leaving " + resolved + " = " + resolved.allReferences())
+                tryGetContainerUri(resolved)
+*/
+                result
+            }
+            in NodeKind.classLike -> {
+                //System.out.println("References leaving " + node + " = " + node.allReferences())
+                val owner = node.getOwnerOrReport()
+                //System.out.println("Jeff owner of " + node + " is " + owner)
+                val containerUri = tryGetContainerUri(owner)
+                //System.out.println("Jeff container uri of " + owner + " is " + containerUri)
+                val result = containerUri?.resolve("${node.classNodeNameWithOuterClass()}.html")
+                //System.out.println("Jeff container uri of " + node + " is " + result)
+                result
+
+            }
             else -> null
         }
     }
@@ -40,7 +75,13 @@ class JavaLayoutHtmlFormatGenerator @Inject constructor(
     override fun tryGetMainUri(node: DocumentationNode): URI? {
         return when (node.kind) {
             NodeKind.Package -> tryGetContainerUri(node)?.resolve("package-summary.html")
-            in NodeKind.classLike -> tryGetContainerUri(node)?.resolve("#")
+            in NodeKind.classLike -> {
+              val containerUri = tryGetContainerUri(node)
+              //System.out.println("Jeff container uri for " + node + " is " + containerUri)
+              val result = containerUri?.resolve("#")
+              //System.out.println("Jeff main uri for " + node + " is " + result)
+              result
+            }
             in NodeKind.memberLike -> {
                 val owner = if (node.owner?.kind != NodeKind.ExternalClass) node.owner else node.owner?.owner
                 if (owner!!.kind in classLike &&
