@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "84829a87_68ca10cb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-07-16T22:00:44Z",
+      "side": 1,
+      "message": "Thanks for the patch. \n\nIs it possible to add a test that covers this case?\n\nAnd is there a bug that captures this issue? https://b.corp.google.com/issues/141713025 or https://b.corp.google.com/issues/127327140 looks close, but maybe they\u0027re different issues. If there isn\u0027t one that matches, please file one",
+      "revId": "9267906a41cd86c6139b62e14f32ef9329e08c98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
