@@ -16,6 +16,24 @@
       "revId": "9267906a41cd86c6139b62e14f32ef9329e08c98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cfc5d7ca_22c631ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1312533
+      },
+      "writtenOn": "2020-07-20T19:59:11Z",
+      "side": 1,
+      "message": "Hi Andrea, I think it is a separate issue, I\u0027ve filed it separately b/161729379\n\nI tried setting up a test for it, but the issue is that this problem only manifests when `{@link}ing` to a symbol external to the build but having the jar containing it on the classpath. and afaict the test infra in the repo cannot support that use case today as there is no way to pass in the classpath to the test runner, and even if there were, we would still have to build a separate jar with the linked-to symbol before the test would be able to succeed.\n\nSo it seems that writing the fix would be very expensive and we at firebase don\u0027t have enough resources atm to do it.\nWould it be ok to submit as is?",
+      "parentUuid": "84829a87_68ca10cb",
+      "revId": "9267906a41cd86c6139b62e14f32ef9329e08c98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
