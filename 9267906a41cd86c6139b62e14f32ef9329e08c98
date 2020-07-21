@@ -34,6 +34,24 @@
       "revId": "9267906a41cd86c6139b62e14f32ef9329e08c98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5dbdb4e6_0abe40d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-07-21T14:27:14Z",
+      "side": 1,
+      "message": "Got it, thanks for the explanation. \n\nDo you use Dokka from source or will you need a binary built to include this change?",
+      "parentUuid": "cfc5d7ca_22c631ba",
+      "revId": "9267906a41cd86c6139b62e14f32ef9329e08c98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
