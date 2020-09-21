@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fc3cb10a_706c552a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-09-21T14:10:21Z",
+      "side": 1,
+      "message": "Does this change impact docs as Kotlin in addition to asJava? \u003cinit\u003e is standard for Kotlin devs/docs (https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-string/#constructors) ",
+      "revId": "a5af8799cebd1fb57e92b998f858f3bc410f9c42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
