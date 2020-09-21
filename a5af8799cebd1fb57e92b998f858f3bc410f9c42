@@ -86,6 +86,24 @@
       "revId": "a5af8799cebd1fb57e92b998f858f3bc410f9c42",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "efae051d_bb30f43b",
+        "filename": "core/testdata/format/dac/javaConstructor/Foo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-09-21T15:29:29Z",
+      "side": 1,
+      "message": "Perfect!",
+      "parentUuid": "3103c5f6_db8b2531",
+      "revId": "a5af8799cebd1fb57e92b998f858f3bc410f9c42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
