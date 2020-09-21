@@ -54,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "fc1fb81d_3526ddbd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1312533
+      },
+      "writtenOn": "2020-09-21T16:11:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "264df973_34939990",
+      "revId": "a5af8799cebd1fb57e92b998f858f3bc410f9c42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b0cd9787_1b84c5f5",
         "filename": "core/testdata/format/dac/javaConstructor/Foo.java",
         "patchSetId": 2
