@@ -34,6 +34,40 @@
       "revId": "a5af8799cebd1fb57e92b998f858f3bc410f9c42",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7303b838_5ddecd1b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-09-21T14:48:58Z",
+      "side": 1,
+      "message": "Ah great, that makes sense! One comment on test cases, then LGTM.",
+      "revId": "a5af8799cebd1fb57e92b998f858f3bc410f9c42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0cd9787_1b84c5f5",
+        "filename": "core/testdata/format/dac/javaConstructor/Foo.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2020-09-21T14:48:58Z",
+      "side": 1,
+      "message": "We need to make sure we keep a test class that has no constructor so that we are testing the implicit constructor documentation. This was a bug that we fixed and want to prevent regression on.",
+      "revId": "a5af8799cebd1fb57e92b998f858f3bc410f9c42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
