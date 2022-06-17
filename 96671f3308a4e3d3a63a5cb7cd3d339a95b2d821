@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43cef4a9_2e2cacd3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1312533
+      },
+      "writtenOn": "2022-06-17T17:02:56Z",
+      "side": 1,
+      "message": "I am unable to build it locally since jcenter is down, looks like your CI also relies on jcenter instead of prebuilts. Is there a way to build it these days?",
+      "revId": "96671f3308a4e3d3a63a5cb7cd3d339a95b2d821",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
