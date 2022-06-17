@@ -16,6 +16,23 @@
       "message": "I am unable to build it locally since jcenter is down, looks like your CI also relies on jcenter instead of prebuilts. Is there a way to build it these days?",
       "revId": "96671f3308a4e3d3a63a5cb7cd3d339a95b2d821",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4df72dcb_cf24a706",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2022-06-17T18:31:44Z",
+      "side": 1,
+      "message": "I\u0027m surprised it is going to jcenter. That isn\u0027t intentional. The solution is to download the dependencies and place them in prebuilts. ",
+      "revId": "96671f3308a4e3d3a63a5cb7cd3d339a95b2d821",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
