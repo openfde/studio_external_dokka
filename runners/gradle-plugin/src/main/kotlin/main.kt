@@ -254,7 +254,7 @@ open class DokkaTask : DefaultTask() {
 
             logger.debug("Dokka found AbstractKotlinCompile task: $it")
             with(ReflectDsl) {
-                val taskSourceRoots: List<File> = it["sourceRootsContainer"]["sourceRoots"].v()
+                val taskSourceRoots: Iterable<File> = it["sourceRootsContainer"]["sourceRoots"].v()
 
                 val abstractKotlinCompileClz = getAbstractKotlinCompileFor(it)!!
 
