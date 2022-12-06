@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aacf6d24_657e5cd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-12-06T10:39:14Z",
+      "side": 1,
+      "message": "any existing tests that could be updated with an sdkExtSince tag?",
+      "revId": "eed6dd88004992da4c3545b756c23b4e62e54043",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ccabefe_9eb29869",
+        "filename": "core/src/main/kotlin/Formats/JavaLayoutHtml/JavaLayoutHtmlFormatOutputBuilder.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 877,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2022-12-06T10:39:14Z",
+      "side": 1,
+      "message": "do we have a tracking bug to make this URL work?",
+      "range": {
+        "startLine": 877,
+        "startChar": 30,
+        "endLine": 877,
+        "endChar": 73
+      },
+      "revId": "eed6dd88004992da4c3545b756c23b4e62e54043",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
