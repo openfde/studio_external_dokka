@@ -81,6 +81,30 @@
       },
       "revId": "eed6dd88004992da4c3545b756c23b4e62e54043",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0bc242c0_19d17492",
+        "filename": "core/src/main/kotlin/Formats/JavaLayoutHtml/JavaLayoutHtmlFormatOutputBuilder.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 877,
+      "author": {
+        "id": 1937565
+      },
+      "writtenOn": "2022-12-06T14:20:17Z",
+      "side": 1,
+      "message": "I filed b/261563512 to track this.",
+      "parentUuid": "52da208e_8f30e501",
+      "range": {
+        "startLine": 877,
+        "startChar": 30,
+        "endLine": 877,
+        "endChar": 73
+      },
+      "revId": "eed6dd88004992da4c3545b756c23b4e62e54043",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
