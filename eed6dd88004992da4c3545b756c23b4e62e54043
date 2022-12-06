@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8e23923d_f022239f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1937565
+      },
+      "writtenOn": "2022-12-06T11:47:27Z",
+      "side": 1,
+      "message": "This is the first commit in dokka in 1.5 years. The tests are gradle based, and gradle support for dokka is broken.\n\nSince we\u0027re migrating off dokka soon anyway I don\u0027t think it\u0027s worth spending time on tests.",
+      "parentUuid": "aacf6d24_657e5cd6",
+      "revId": "eed6dd88004992da4c3545b756c23b4e62e54043",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6ccabefe_9eb29869",
         "filename": "core/src/main/kotlin/Formats/JavaLayoutHtml/JavaLayoutHtmlFormatOutputBuilder.kt",
         "patchSetId": 1
@@ -31,6 +49,30 @@
       "writtenOn": "2022-12-06T10:39:14Z",
       "side": 1,
       "message": "do we have a tracking bug to make this URL work?",
+      "range": {
+        "startLine": 877,
+        "startChar": 30,
+        "endLine": 877,
+        "endChar": 73
+      },
+      "revId": "eed6dd88004992da4c3545b756c23b4e62e54043",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52da208e_8f30e501",
+        "filename": "core/src/main/kotlin/Formats/JavaLayoutHtml/JavaLayoutHtmlFormatOutputBuilder.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 877,
+      "author": {
+        "id": 1937565
+      },
+      "writtenOn": "2022-12-06T11:47:27Z",
+      "side": 1,
+      "message": "Good point. We don\u0027t, but I\u0027m hoping devrel has: it\u0027s the same URL as used in doclava. Let\u0027s bring it up in our sync with devrel tomorrow.",
+      "parentUuid": "6ccabefe_9eb29869",
       "range": {
         "startLine": 877,
         "startChar": 30,
