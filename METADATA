@@ -1,0 +1,19 @@
+<<<<<<< HEAD   (7f79c3 Snap for 5754798 from f1827c37b50434598d91e7df414f985343e2e7)
+=======
+name: "dokka"
+description:
+  "Dokka is a documentation engine for Kotlin and Java."
+  "For version information, please see the README.android file"
+third_party {
+  url {
+    type: GIT
+    value: "https://github.com/Kotlin/dokka.git"
+  }
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2019
+    month: 7
+    day: 24
+  }
+}
+>>>>>>> BRANCH (77665b Remove -language-version flags from dokka am: 7b150bbe96)
