@@ -16,6 +16,24 @@
       "message": "I\u0027m not familiar with janitors. Can you explain why this is necessary?",
       "revId": "a6669d53c79c407936201da4b036dccc78513c43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8618135e_5591fcd5",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-20T16:37:37Z",
+      "side": 1,
+      "message": "this is one of the requirements of go/android-3p (https://android-review.git.corp.google.com/c/platform/system/core/+/3427972 updates the file to be a bit more self-explanatory).",
+      "parentUuid": "396cbc23_ff872c9c",
+      "revId": "a6669d53c79c407936201da4b036dccc78513c43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
