@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "396cbc23_ff872c9c",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1470382
+      },
+      "writtenOn": "2024-12-20T16:12:05Z",
+      "side": 1,
+      "message": "I\u0027m not familiar with janitors. Can you explain why this is necessary?",
+      "revId": "a6669d53c79c407936201da4b036dccc78513c43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
